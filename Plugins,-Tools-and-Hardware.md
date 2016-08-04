@@ -88,8 +88,8 @@ https://github.com/pragdave/reveal-embed-video
 Powerpoint macro to reveal
 https://github.com/ignatandrei/ppt2reveal/tree/master
 
-Embed ACE editors into a reveal.js presentation
-https://github.com/Gottox/reveal.js-ace
+Embed ACE editors into a reveal.js presentation  
+https://github.com/Gottox/reveal.js-ace ([Demo](http://gottox.de/reveal.js-ace/#/))
 
 ## Tools
 Useful tools for working with reveal.js.
