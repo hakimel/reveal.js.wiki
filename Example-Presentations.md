@@ -7,6 +7,7 @@ Featured:
 * [Mass of Planets | Explore the solar system with hand gestures](http://lightning.fm/massofplanets/)
 
 Feel free to edit this page and add your own presentations below:
+* [The quest for insights, the true objective of big data](http://infovis.co/bigDataQuest/) by [John Alexis Guerra Gómez](https://github.com/john-guerra) 
 * [Introduction to javascript and max/msp with javascript](http://hems.io/max.js)
 * [The Arab Uprisings Five Years On](http://www.cfr.org/middle-east-and-north-africa/arab-uprisings-five-years/p37375)
 * [Presentador- automatically creates presentations](http://presentr.tk/)
