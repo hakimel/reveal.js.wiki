@@ -148,3 +148,4 @@ Feel free to edit this page and add your own presentations below:
 * [Portfolio of a visual designer](http://marinaroot.github.io/) by [@marinaroot](https://github.com/marinaroot) (contains custom menu + [open-sourced on github](https://github.com/marinaroot/marinaroot.github.io))
 * [Portfolio of a multidisciplinary designer](http://evgeny-romanchenko.com/)
 * [SaltStack: Modern Infrastructure Management (German)] (http://hoebel.net/presentations_archive/saltstack/saltstack.html) by [@xenuser](https://github.com/xenuser)
+* [Internet-Marketing-A Case Study on Q-Telecoms Marketing Technique-Greek Language](https://bill-mpakas.github.io/Digital-Marketing-reveal/#/)
