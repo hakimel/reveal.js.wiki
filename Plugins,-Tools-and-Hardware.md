@@ -91,6 +91,9 @@ https://github.com/ignatandrei/ppt2reveal/tree/master
 Embed ACE editors into a reveal.js presentation  
 https://github.com/Gottox/reveal.js-ace ([Demo](http://gottox.de/reveal.js-ace/#/))
 
+Navigate slides with your voice
+https://github.com/mschmo/reveal-speech ([Demo](http://mattschmoyer.com/projects/speech-presentation#/))
+
 ## Tools
 Useful tools for working with reveal.js.
 
