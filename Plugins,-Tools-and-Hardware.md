@@ -94,6 +94,9 @@ https://github.com/Gottox/reveal.js-ace ([Demo](http://gottox.de/reveal.js-ace/#
 Navigate slides with your voice
 https://github.com/mschmo/reveal-speech ([Demo](http://mattschmoyer.com/projects/speech-presentation#/))
 
+Add executable code examples
+https://github.com/dluxemburg/reveal-terminal-slide
+
 ## Tools
 Useful tools for working with reveal.js.
 
