@@ -95,7 +95,7 @@ Navigate slides with your voice
 https://github.com/mschmo/reveal-speech ([Demo](http://mattschmoyer.com/projects/speech-presentation#/))
 
 Add executable code examples
-https://github.com/dluxemburg/reveal-terminal-slide
+https://github.com/dluxemburg/reveal-run-in-terminal
 
 ## Tools
 Useful tools for working with reveal.js.
