@@ -1,7 +1,7 @@
 ## Plugins
-A list of external reveal.js plugins. External meaning they don't live inside of the reveal.js repository. If you would like to add your plugin to this list, please add it to the bottom of the list.
+A list of reveal.js plugins. Feel free to add your own!
 
-A slideout menu to quickly jump to any slide by title. Also optionally changes the theme and sets the default transition.
+A slideout menu to quickly jump to any slide by title. Also optionally changes the theme and sets the default transition.  
 https://github.com/denehyg/reveal.js-menu ([Demo](https://denehyg.github.io/reveal.js-menu))
 
 A collection of plugins https://github.com/rajgoel/reveal.js-plugins/ including:
@@ -15,10 +15,10 @@ A collection of plugins https://github.com/rajgoel/reveal.js-plugins/ including:
 - [spreadsheet](https://github.com/rajgoel/reveal.js-plugins/tree/master/spreadsheet) :
  A plugin for adding Excel-like spreadsheets with formulas ([Demo](http://courses.telematique.eu/reveal.js-plugins/spreadsheet-demo.html))
 
-Slide accessibility plugin
+Slide accessibility plugin  
 https://github.com/marcysutton/reveal-a11y
 
-A plugin for animated svg
+A plugin for animated svg  
 https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate ([Demo](http://courses.telematique.eu/reveal.js-animate/index.html#/20))
 
 Control reveal.js remotely from another browser tab or device  
