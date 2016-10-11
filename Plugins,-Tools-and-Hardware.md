@@ -100,6 +100,9 @@ https://github.com/mschmo/reveal-speech ([Demo](http://mattschmoyer.com/projects
 Add executable code examples
 https://github.com/dluxemburg/reveal-run-in-terminal
 
+Courseware plugin
+https://github.com/Sonaryr/reveal.js-coursemod
+
 ## Tools
 Useful tools for working with reveal.js.
 
