@@ -63,10 +63,6 @@ https://github.com/e-gor/Reveal.js-TOC-Progress ([Demo](https://e-gor.github.io/
 Footer showing title of presentation.  
 https://github.com/e-gor/Reveal.js-Title-Footer ([Demo](https://e-gor.github.io/Reveal.js-Title-Footer/demo))
 
-Chartjs integration.  
-https://gitlab.com/dvenkatsagar/reveal-chart
-([Demo](https://dvenkatsagar.github.io/prez/reveal-chart.html))
-
 Load external files (HTML).
 https://github.com/calevans/external
 
