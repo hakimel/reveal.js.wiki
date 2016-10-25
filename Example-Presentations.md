@@ -151,3 +151,4 @@ Feel free to edit this page and add your own presentations below:
 * [Introduction to jsrsasign: free pure JavaScript cryptography library](https://kjur.github.io/jsrsasign/slide_e/) by [@kjur](https://twitter.com/kjur)
 * [Introduction to DigiDoki: On demand phone repair (تعمیر موبایل در محل)](http://digidoki.com/digidoci-intro@/) by [DPQ](http://dpq.co.ir)
 * [Autodesk Forge Viewer: Visual Reports with Connected Data](https://leefsmp.github.io/forge-connected-data/#/1) by [Philippe Leefsma](https://twitter.com/F3lipek) / [@F3lipek](https://twitter.com/F3lipek)
+* [TheTower - VR Game made with XVR Engine](https://gabryxx7.github.io/slides.html) by [Gabriele Marini (Gabryxx7)](https://github.com/Gabryxx7)
