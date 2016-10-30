@@ -99,6 +99,9 @@ https://github.com/dluxemburg/reveal-run-in-terminal
 Courseware plugin
 https://github.com/Sonaryr/reveal.js-coursemod
 
+KaTeX support (alternative to MathJax)
+https://github.com/JeremyHeleine/KaTeX-for-reveal.js
+
 ## Tools
 Useful tools for working with reveal.js.
 
