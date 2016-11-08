@@ -113,7 +113,8 @@ Useful tools for working with reveal.js.
 - [uncloak](https://github.com/lmtm/uncloak) Reveal.js theme editor to tweak colors and font styles in a live GUI.
 - [cleaver](https://github.com/sudodoki/reveal-cleaver-theme) Reveal-cleaver-theme enables you to easily create a very easy way reveal.js slideshow from a dummy markdown file.
 - [hacker-slides](https://github.com/jacksingleton/hacker-slides) Visual editor; A simple app that combines Ace Editor and RevealJS
-- [kreator.js](https://github.com/piatra/kreator.js) Visual editor; A GUI for reveal.js 
+- [kreator.js](https://github.com/piatra/kreator.js) Visual editor; A GUI for reveal.js
+- [reveal-cli](https://github.com/cesar/reveal-cli) CLI tool for scaffolding (and deploying to GH Pages) reveal.js presentations
 
 ## Hardware
 
