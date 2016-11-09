@@ -153,3 +153,4 @@ Feel free to edit this page and add your own presentations below:
 * [Autodesk Forge Viewer: Visual Reports with Connected Data](https://leefsmp.github.io/forge-connected-data/#/1) by [Philippe Leefsma](https://twitter.com/F3lipek) / [@F3lipek](https://twitter.com/F3lipek)
 * [TheTower - VR Game made with XVR Engine](https://gabryxx7.github.io/slides.html) by [Gabriele Marini (Gabryxx7)](https://github.com/Gabryxx7)
 * [GETTING STARTED WITH INTEL® EDISON AND ARDUINO BREAKOUT BOARD](https://surendharreddy.github.io/edison) by [Surendhar Reddy](https://github.com/surendharreddy)
+* reveal.js template: [reveal.js presentation written in markdown set up with fabric & fabsetup](https://theno.github.io/revealjs_template) by [@theno](https://github.com/theno)
