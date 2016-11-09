@@ -115,6 +115,7 @@ Useful tools for working with reveal.js.
 - [hacker-slides](https://github.com/jacksingleton/hacker-slides) Visual editor; A simple app that combines Ace Editor and RevealJS
 - [kreator.js](https://github.com/piatra/kreator.js) Visual editor; A GUI for reveal.js
 - [reveal-cli](https://github.com/cesar/reveal-cli) CLI tool for scaffolding (and deploying to GH Pages) reveal.js presentations
+- [fab setup.revealjs](https://github.com/theno/fabsetup/blob/master/howtos/revealjs.md) reveal.js template; set up or update a reveal.js presentation with slides written in markdown
 
 ## Hardware
 
