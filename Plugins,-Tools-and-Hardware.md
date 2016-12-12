@@ -105,6 +105,9 @@ https://github.com/JeremyHeleine/KaTeX-for-reveal.js
 Add progress bar of elapsed time
 https://github.com/tkrkt/reveal.js-elapsed-time-bar ([Demo](https://tkrkt.github.io/reveal.js-elapsed-time-bar/#/))
 
+Easier typing with explicit links (links with same href and text)
+https://www.topbug.net/revealjs-explicit-link/ ([Source](https://gitlab.com/xuhdev/revealjs-explicit-link))
+
 ## Tools
 Useful tools for working with reveal.js.
 
