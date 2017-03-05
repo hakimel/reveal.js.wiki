@@ -66,6 +66,9 @@ https://github.com/e-gor/Reveal.js-Title-Footer ([Demo](https://e-gor.github.io/
 Load external files (HTML).
 https://github.com/calevans/external
 
+Load external Files (improved version, recursive inclusion and relative paths now possible):
+https://github.com/janschoepke/reveal_external
+
 Editor for code demonstrations.
 https://github.com/ctangel/RevealEditor
 
