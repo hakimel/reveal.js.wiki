@@ -158,3 +158,4 @@ Feel free to edit this page and add your own presentations below:
 * reveal.js template: [reveal.js presentation written in markdown set up with fabric & fabsetup](https://theno.github.io/revealjs_template) by [@theno](https://github.com/theno)
 * think-git : [A `git` introduction using reveal and d3.js](http://kdheepak.com/think-git/)
 * [Laravel Package Development](https://sebdesign.github.io/laravel-package-development-presentation/) by [@sebdesign](https://github.com/sebdesign)
+* [PHP 7 Presentation](https://crazy-max.github.io/php7-presentation/) by [@crazy-max]
