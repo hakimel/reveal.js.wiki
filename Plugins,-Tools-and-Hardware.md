@@ -111,6 +111,10 @@ https://github.com/tkrkt/reveal.js-elapsed-time-bar ([Demo](https://tkrkt.github
 Easier typing with explicit links (links with same href and text)
 https://www.topbug.net/revealjs-explicit-link/ ([Source](https://gitlab.com/xuhdev/revealjs-explicit-link))
 
+Basic Text-To-Speech - Have your show read out loud 
+https://github.com/jamjolu/tts_basics_for_revealjs 
+and demo: https://jamjolu.github.io/tts_basics_for_revealjs
+
 ## Tools
 Useful tools for working with reveal.js.
 
