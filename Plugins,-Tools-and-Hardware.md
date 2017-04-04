@@ -27,7 +27,7 @@ https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate ([Demo](http://
 Control reveal.js remotely from another browser tab or device  
 https://github.com/ysmood/notell
 
-Control your reveal.js presentation from another device
+Control your reveal.js presentation from a browser on any device with network connectivity    
 https://github.com/crossbario/crossbar-examples/tree/master/iotcookbook/device/browser/revealremote
 
 Advance through your reveal.js presentation slides by waving in front of your webcam  
