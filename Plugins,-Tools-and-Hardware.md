@@ -34,7 +34,7 @@ Advance through your reveal.js presentation slides by waving in front of your we
 https://github.com/functino/reveal.js-wave-plugin ([Demo](http://functino.github.com/reveal.js-wave-plugin/))  
 
 Use your gamepad as a remote to advance through your slides  
-https://github.com/functino/reveal.js-gamepad-plugin
+https://github.com/bibixx/reveal.js-gamepad-plugin
 
 Tagcloud generator  
 https://github.com/sebhildebrandt/reveal.js-tagcloud-plugin
