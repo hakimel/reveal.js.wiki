@@ -8,15 +8,15 @@ A slideout menu to quickly jump to any slide by title. Also optionally changes t
 https://github.com/denehyg/reveal.js-menu ([Demo](https://denehyg.github.io/reveal.js-menu))
 
 A collection of plugins https://github.com/rajgoel/reveal.js-plugins/ including:
-- [anything](https://github.com/rajgoel/reveal.js-plugins/tree/master/anything): a plugin for adding plots, charts, animated SVGs, or anything else inside an HTML object using a JSON string and a javascript function ([Demo](http://courses.telematique.eu/reveal.js-plugins/anything-demo.html))
-- [audio-slideshow](https://github.com/rajgoel/reveal.js-plugins/tree/master/audio-slideshow): a plugin for easy audio playback and recording ([Demo](http://courses.telematique.eu/reveal.js-plugins/audio-slideshow-demo.html))
+- [anything](https://github.com/rajgoel/reveal.js-plugins/tree/master/anything): a plugin for adding plots, charts, animated SVGs, or anything else inside an HTML object using a JSON string and a javascript function ([Demo](https://rajgoel.github.io/reveal.js-demos/anything-demo.html))
+- [audio-slideshow](https://github.com/rajgoel/reveal.js-plugins/tree/master/audio-slideshow): a plugin for easy audio playback and recording ([Demo](https://rajgoel.github.io/reveal.js-demos/audio-slideshow-demo.html))
 - [chalkboard](https://github.com/rajgoel/reveal.js-plugins/tree/master/chalkboard):
- A plugin adding a chalkboard and slide annotation ([Demo](http://courses.telematique.eu/reveal.js-plugins/chalkboard-demo.html))
-- [chart](https://github.com/rajgoel/reveal.js-plugins/tree/master/chart): a plugin for easy integration of charts ([Demo](http://courses.telematique.eu/reveal.js-plugins/chart-demo.html))
+ A plugin adding a chalkboard and slide annotation ([Demo](https://rajgoel.github.io/reveal.js-demos/chalkboard-demo.html))
+- [chart](https://github.com/rajgoel/reveal.js-plugins/tree/master/chart): a plugin for easy integration of charts ([Demo](https://rajgoel.github.io/reveal.js-demos/chart-demo.html))
 - [mathsvg](https://github.com/rajgoel/reveal.js-plugins/tree/master/mathsvg):
  An extension of the math.js plugin allowing to render LaTeX expressions in SVG.
 - [spreadsheet](https://github.com/rajgoel/reveal.js-plugins/tree/master/spreadsheet) :
- A plugin for adding Excel-like spreadsheets with formulas ([Demo](http://courses.telematique.eu/reveal.js-plugins/spreadsheet-demo.html))
+ A plugin for adding Excel-like spreadsheets with formulas ([Demo](https://rajgoel.github.io/reveal.js-demos/spreadsheet-demo.html))
 
 Slide accessibility plugin  
 https://github.com/marcysutton/reveal-a11y
