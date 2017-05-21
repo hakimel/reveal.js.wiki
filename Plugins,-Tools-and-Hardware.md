@@ -134,6 +134,7 @@ Useful tools for working with reveal.js.
 - [reveal-cli](https://github.com/cesar/reveal-cli) CLI tool for scaffolding (and deploying to GH Pages) reveal.js presentations
 - [fab setup.revealjs](https://github.com/theno/fabsetup/blob/master/howtos/revealjs.md) fabric script: Set up a reveal.js presentation with slides written in markdown
 - [slide-builder](https://github.com/benfoxall/slide-builder) for programmatically adding fragments/steps to a slide (useful for embedding multi-step visualisations)
+- [present : reveal.js Workflow Automation](https://github.com/anantshri/present) for automating workflow using bash, reveal.js, external markdown. allowing features like import markdown, reuse markdown and markdown library.
 
 ## Hardware
 
