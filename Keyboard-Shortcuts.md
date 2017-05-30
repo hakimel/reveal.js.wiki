@@ -4,7 +4,7 @@ The default keyboard shortcuts are:
 * `f`: Full-screen
 * `s`: Show slide notes
 * `o`: Toggle overview
-* `.` (`Period` or `b`: Turn screen black
+* `.` (`Period`, `b` or `/`: Turn screen black
 * `Esc`: Escape from full-screen, or toggle overview
 
 These can be overridden; see `Readme.md`.
