@@ -25,6 +25,9 @@ https://github.com/marcysutton/reveal-a11y
 A plugin for animated svg  
 https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate ([Demo](http://courses.telematique.eu/reveal.js-animate/index.html#/20))
 
+Use fullscreen images in slides (note there are several versions of this plugin floating about)
+https://github.com/chrismetcalf/reveal.js-fullscreen-img
+
 Control reveal.js remotely from another browser tab or device  
 https://github.com/ysmood/notell
 
