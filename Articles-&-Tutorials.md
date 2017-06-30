@@ -1,10 +1,10 @@
 [An in-depth video walkthrough of reveal.js on lynda.com](http://www.lynda.com/CSS-tutorials/Online-Presentations-revealjs/137904-2.html)
 
+[Video Tutorial - Quick introduction to Reveal.js](https://scrimba.com/casts/cast-1975)
+
 [Template for reveal.js presentations using Sinatra web framework](https://github.com/nicolasiensen/reveal.js-sinatra)
 
 [Adding mouse click navigation to Reveal.js](http://www.raymondcamden.com/2012/10/20/Adding-mouse-click-navigation-to-revealjs/)
-
-[Video Tutorial - Introduction to Reveal.js](https://scrimba.com/casts/cast-1975)
 
 [Push reveal.js notes into the console](https://www.raymondcamden.com/2012/08/15/Push-revealjs-notes-into-the-console/)
 
