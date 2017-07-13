@@ -8,6 +8,7 @@ Featured:
 * [Mass of Planets | Explore the solar system with hand gestures](http://lightning.fm/massofplanets/)
 
 Feel free to edit this page and add your own presentations below:
+* A [viewer for markdown files](https://rajgoel.github.io/reveal.js-demos/markdown-viewer.html) such as [this one](https://rajgoel.github.io/reveal.js-demos/example.md)
 * [Introduction to IoT and IoT Platforms](https://aolab.github.io/IoT101/#/), by [@1995parham](https://github.com/1995parham).
 * [Untangling the hairball](johnguerra.co/slides/untanglingTheHairball/#/), [John Alexis Guerra Gómez](http://twitter.com/duto_guerra) talk at [OpenVisConf 2017](https://openvisconf.com/#jgomez-video-item).
 * [ActivityWatch | Log what you do on your computer. Simple, extensible, no third parties.](http://activitywatch.net/slides/) by [@ErikBjare](https://github.com/ErikBjare)
