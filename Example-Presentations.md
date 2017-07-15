@@ -8,6 +8,7 @@ Featured:
 * [Mass of Planets | Explore the solar system with hand gestures](http://lightning.fm/massofplanets/)
 
 Feel free to edit this page and add your own presentations below:
+* A [100-slides-presentation about a digital trace scoring system for cyber security purpose](http://bit.ly/g2score) by [@cgi1](https://github.com/cgi1)
 * A [viewer for markdown files](https://rajgoel.github.io/reveal.js-demos/markdown-viewer.html) such as [this one](https://rajgoel.github.io/reveal.js-demos/example.md)
 * [Introduction to IoT and IoT Platforms](https://aolab.github.io/IoT101/#/), by [@1995parham](https://github.com/1995parham).
 * [Untangling the hairball](johnguerra.co/slides/untanglingTheHairball/#/), [John Alexis Guerra Gómez](http://twitter.com/duto_guerra) talk at [OpenVisConf 2017](https://openvisconf.com/#jgomez-video-item).
