@@ -166,3 +166,4 @@ Feel free to edit this page and add your own presentations below:
 * [Laravel Package Development](https://sebdesign.github.io/laravel-package-development-presentation/) by [@sebdesign](https://github.com/sebdesign)
 * [PHP 7 Presentation](https://crazy-max.github.io/php7-presentation/) by [@crazy-max](https://github.com/crazy-max)
 * [NodejS: cómo usar JavaScript en todos lados](https://nicolasquiroz.com/node-lightning-talk/) by [Nicolás Quiroz](https://github.com/nhsz)
+* A summary of [*Traction: How Any Startup Can Achieve Explosive Customer Growth*](https://smaroukis.github.io/traction_summary) by [Spencer Maroukis](https://github.com/smaroukis) for [Edible](https://www.edibleproject.io)
