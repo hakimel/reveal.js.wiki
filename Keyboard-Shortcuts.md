@@ -13,5 +13,6 @@ The default keyboard shortcuts are:
 - <kbd>ESC</kbd>, <kbd>O</kbd>: Slide overview / Escape from full-screen
 - <kbd>S</kbd>: Speaker notes view
 - <kbd>?</kbd>: Show keyboard shortcuts
+- <kbd>alt</kbd> + click: Zoom in. Repeat to zoom back out.
 
 These can be overridden; see `Readme.md`.
