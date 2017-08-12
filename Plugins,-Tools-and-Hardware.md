@@ -139,6 +139,7 @@ Useful tools for working with reveal.js.
 - [slide-builder](https://github.com/benfoxall/slide-builder) for programmatically adding fragments/steps to a slide (useful for embedding multi-step visualisations)
 - [present : reveal.js Workflow Automation](https://github.com/anantshri/present) for automating workflow using bash, reveal.js, external markdown. allowing features like import markdown, reuse markdown and markdown library.
 - [markdown-viewer.html](https://rajgoel.github.io/reveal.js-demos/markdown-viewer.html) A reveal.js presentation allowing to load and present local markdown files such as [this one](https://rajgoel.github.io/reveal.js-demos/example.md).
+- [GitPitch](https://github.com/gitpitch/gitpitch) just markdown then git-commit on any branch within a GitHub, GitLab, BitBucket, GitBucket, Gitea or Gogs repo for instant online and offline presentations.
 
 ## Hardware
 
