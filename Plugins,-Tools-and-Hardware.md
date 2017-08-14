@@ -122,6 +122,9 @@ Basic Text-To-Speech - Have your show read out loud
 https://github.com/jamjolu/tts_basics_for_revealjs  
 and demo: https://jamjolu.github.io/tts_basics_for_revealjs
 
+Badges - Add badges to you code snippets (or other stuff)
+https://github.com/ThomasWeinert/reveal-badges 
+
 ## Tools
 Useful tools for working with reveal.js.
 
