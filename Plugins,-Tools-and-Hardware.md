@@ -138,6 +138,7 @@ Useful tools for working with reveal.js.
 - [cleaver](https://github.com/sudodoki/reveal-cleaver-theme) Reveal-cleaver-theme enables you to easily create a very easy way reveal.js slideshow from a dummy markdown file.
 - [hacker-slides](https://github.com/jacksingleton/hacker-slides) Visual editor; A simple app that combines Ace Editor and RevealJS
 - [kreator.js](https://github.com/piatra/kreator.js) Visual editor; A GUI for reveal.js
+- [generator-reveal](https://github.com/slara/generator-reveal) Yeoman generator for reveal.js
 - [reveal-cli](https://github.com/cesar/reveal-cli) CLI tool for scaffolding (and deploying to GH Pages) reveal.js presentations
 - [fab setup.revealjs](https://github.com/theno/fabsetup/blob/master/howtos/revealjs.md) fabric script: Set up a reveal.js presentation with slides written in markdown
 - [slide-builder](https://github.com/benfoxall/slide-builder) for programmatically adding fragments/steps to a slide (useful for embedding multi-step visualisations)
