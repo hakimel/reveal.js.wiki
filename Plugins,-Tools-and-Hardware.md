@@ -20,6 +20,9 @@ A collection of plugins https://github.com/rajgoel/reveal.js-plugins/ including:
 - [spreadsheet](https://github.com/rajgoel/reveal.js-plugins/tree/master/spreadsheet) :
  A plugin for adding Excel-like spreadsheets with formulas ([Demo](https://rajgoel.github.io/reveal.js-demos/spreadsheet-demo.html))
 
+D3.js plugin to embed dynamic visualizations with transitions triggered by slide navigation ([Demo](http://jlegewie.com/reveal.js-d3js-plugin/demo/index.html#/))
+https://github.com/jlegewie/reveal.js-d3js-plugin
+
 Slide accessibility plugin  
 https://github.com/marcysutton/reveal-a11y
 
