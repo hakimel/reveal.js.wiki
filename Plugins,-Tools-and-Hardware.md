@@ -148,6 +148,7 @@ Useful tools for working with reveal.js.
 - [present : reveal.js Workflow Automation](https://github.com/anantshri/present) for automating workflow using bash, reveal.js, external markdown. allowing features like import markdown, reuse markdown and markdown library.
 - [markdown-presenter.html](https://rajgoel.github.io/reveal.js-demos/markdown-presenter.html) A reveal.js presentation allowing to load and present local markdown files such as [this one](https://rajgoel.github.io/reveal.js-demos/example.md).
 - [GitPitch](https://github.com/gitpitch/gitpitch) just markdown then git-commit on any branch within a GitHub, GitLab, BitBucket, GitBucket, Gitea or Gogs repo for instant online and offline presentations.
+- [emacs-reveal](https://gitlab.com/oer/emacs-reveal) Generate reveal.js presentations with audio explanations as OER from simple texts in Org Mode with GNU Emacs
 
 ## Hardware
 
