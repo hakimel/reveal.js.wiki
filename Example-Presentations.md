@@ -31,14 +31,14 @@ Feel free to edit this page and add your own presentations below:
 * [Javascript micro-benchmark cautions](http://mrale.ph/talks/lxjs2013/#/) & [video](http://www.youtube.com/watch?v=65-RbBwZQdU) by Vyacheslav Egorov at LXJS13
 * [Introduction to MATLAB](http://www.eui.eu/Personal/Researchers/KPytka/classes/presentation/matlab.html) by [Krzysztof Pytka](http://www.kpytka.eu) and Nicolas Aragon
 * [Intro to RubyMotion](http://gantman.github.io/RubyMotion-Intro/) by [Gant Laborde](http://www.iconoclastlabs.com/)
-* [Renault Société] (http://www.societe.co.za) by [Promise Digital] (http://www.promisedigital.co.za)
+* [Renault Société](http://www.societe.co.za) by [Promise Digital](http://www.promisedigital.co.za)
 * [Try Raspberry Pi](http://imcaspar.github.com/try-respi/) by [@imcaspar](https://github.com/imcaspar)
 * [Raspberry Pi - Web Server With Python ](http://opensourcesoftwarepractice.org/Raspberry-Pi-Web-Server-With-Python/) by [@luisibanez](https://github.com/luisibanez)
 * http://zendev.com.br/apresentacao/ by [@edbizarro](https://github.com/edbizarro)
 * http://www.ideapolisagency.com/ by [@achrafkassioui](http://twitter.com/achrafkassioui)
 * http://lucienfrelin.com/ by [@lucienfrelin](http://twitter.com/lucienfrelin)
 * http://creatorrr.github.com/ThePoet/
-* [Not Your Mother's Web3D: Integrating X3DOM, jQuery and HTML5] (http://math.nist.gov/~SRessler/x3dom/revealjs14/jQueryTut.html#/) by [Sandy Ressler] (http://math.nist.gov/~SRessler/)
+* [Not Your Mother's Web3D: Integrating X3DOM, jQuery and HTML5](http://math.nist.gov/~SRessler/x3dom/revealjs14/jQueryTut.html#/) by [Sandy Ressler](http://math.nist.gov/~SRessler/)
 * [Webapp Development Stack & Tooling](http://dl.dropbox.com/u/39519/talks/jquk-tooling%2Bappstack/index.html) by [Paul Irish](https://github.com/paulirish)
 * [Lock-free algorithms](http://concurrencykit.org/presentations/lockfree_introduction/) by Samy Al Bahra
 * [Not Your Average Drag and Drop](http://www.thecssninja.com/talks/not_your_average_dnd/) by [Ryan Seddon](https://github.com/ryanseddon)
@@ -58,24 +58,24 @@ Feel free to edit this page and add your own presentations below:
 * [PhoneGap Pain Points](http://phonegap-pain-points.appspot.com/) by [Pamela Fox](https://github.com/pamelafox)
 * [UX Training](http://talks.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
 * [Ocean Geodesign Using Real-Time Web Technologies](http://mcclintock-lab.github.com/esri-uc-presentation-2012/#/)
-* [Presentation for a new Streetsoccer urban game (in French)] (http://www.photonautes-associes.fr/streetsoccer/siteV2/) by [Bruno auvergne](https://twitter.com/Photonautes)
+* [Presentation for a new Streetsoccer urban game (in French)](http://www.photonautes-associes.fr/streetsoccer/siteV2/) by [Bruno auvergne](https://twitter.com/Photonautes)
 * [Design For Programmers](http://www.adidahiya.com/design.html)
 * [Pure, functional JavaScript](http://cjohansen.no/talks/2012/javazone/) ([video](http://vimeo.com/49384334)) by [Christian Johansen](https://github.com/cjohansen)
 * [Writing Awesome Code](http://slides.drublic.de/awesome-code/)
 * [The State of JavaScript](http://brendaneich.github.com/Strange-Loop-2012/) by [Brendan Eich](https://github.com/brendaneich)
-* [Javascript : techniques de compression de code] (http://ehouais.net/talks/2012/javascript-demos) (french) by [Philippe Deschaseaux](https://twitter.com/ehouais)
+* [Javascript : techniques de compression de code](http://ehouais.net/talks/2012/javascript-demos) (french) by [Philippe Deschaseaux](https://twitter.com/ehouais)
 * [Backbone.js](http://www.rvl.io/mindelusions/backbonejs) by [Anthony Decena](https://github.com/mindelusions)
 * [Teaching Nodebots to Walk, with JavaScript](https://dl.dropbox.com/u/3531958/empirejs/index.html) by [Rick Waldron](http://github.com/rwldrn) at EmpireJS
 * [JavaScript: The Real Bad Parts](http://johnkpaul.github.com/presentations/empirejs/javascript-bad-parts/) by [John K. Paul](https://github.com/johnkpaul) at EmpireJS
-* [Future Friendly Web Design for Libraries] (http://www.ns4lib.com/talks/future-friendly) by [Michael Schofield] (https://github.com/michaelschofield)
-* [Showcasing mobile websites for vacation in Germany] (http://www.accessio.mobi/rvl/urlaub-deutschland.cfm) by [Eckard Ritter] (https://github.com/xsmobi)
+* [Future Friendly Web Design for Libraries](http://www.ns4lib.com/talks/future-friendly) by [Michael Schofield](https://github.com/michaelschofield)
+* [Showcasing mobile websites for vacation in Germany](http://www.accessio.mobi/rvl/urlaub-deutschland.cfm) by [Eckard Ritter](https://github.com/xsmobi)
 * [Video streaming on the Web](http://arild.github.com/fagdag_aug2012)
 * [Knockout.js for dealing with complex UI](http://arild.github.com/fagdag_nov2012)
 * [Machine Learning Introduction](http://pieroit.github.io/machine-learning-open-course/index.html#/) by [pieroit](http://pieroit.org/portfolio)
 * [Machine Learning Tutorial](http://www.cip.ifi.lmu.de/~nickel/iswc2012-slides/) by [Maximilian Nickel](http://www.cip.ifi.lmu.de/~nickel/)
 * [Introduction to Haskell](http://shuklan.com/haskell/lec01.html) by [Nishant Shukla](http://shuklan.com)
 * [WebGL through Three JS](http://dimroc.github.com/reveal.js-threejs/) by [Dimitri Roche](https://github.com/dimroc)
-* [Bootstrap presentation] (http://hellopixel.net/bootstrap-pres) by [@simo_endre] (http://twitter.com/simo_endre)
+* [Bootstrap presentation](http://hellopixel.net/bootstrap-pres) by [@simo_endre](http://twitter.com/simo_endre)
 * [D3.js 101: A Technical Intro](http://scottcheng.github.com/d3js-101/) by [Scott Cheng](http://scottcheng.com/)
 * [Resume 'Revealed'](http://david.coullet.info) by [@Joshu42](https://github.com/joshu42)
 * [Presentations for Programmers](http://marcduiker.azurewebsites.net/presentations/presentations%20for%20programmers.html#/) by [@marcduiker](http://twitter.com/@marcduiker)
@@ -94,20 +94,19 @@ Feel free to edit this page and add your own presentations below:
 * [Sample scientific talk](https://www.cfa.harvard.edu/~pwilliam/htmltalk/#/13) (on magnetism in small stars) by [Peter Williams](https://github.com/pkgw) — with [pdf.js](https://github.com/mozilla/pdf.js) integration example and a few other customizations
 * [xtopdf - a Python toolkit for PDF creation](http://slid.es/vasudevram/xtopdf)  by [@vasudevram](https://mobile.twitter.com/vasudevram)
 * [Culture and Empire](http://cultureandempire.com/) a full book Revealed by [@hintjens](https://twitter.com/hintjens)
-* [Creatividad - USACH University talk] (http://piezoworks.be/creatividad) by [@Cmaliqueo] (https://twitter.com/cmaliqueo)
-* [PHP, frameworks, Yii2] (http://slides.rmcreative.ru/2013/php-frameworks-yii2-en/#/) by [Alexander Makarov] (http://rmcreative.ru/author)
-* [PHP, frameworks, Yii2 - In Persian] (http://yii2.swsco.ir/#/) by [Seyed Sajjad Shahcheragean] (http://shgn.ir)
-* [Groovy - Com exemplos] (http://mosampaio.github.io/groovy-workshop) by [@mosampaio](https://github.com/mosampaio)
-* [Mathematics Videos presented in a video box] (http://www.echteinfach.tv/videobox/) by [Echt Einfach TV](http://www.echteinfach.tv/) (implemented loading of youtube iframes only when slide appears)
-* [Bootstrapping Groovy] (http://P7h.github.io/Groovy) by Prashanth Babu ([@P7h](https://github.com/P7h)).
+* [Creatividad - USACH University talk](http://piezoworks.be/creatividad) by [@Cmaliqueo](https://twitter.com/cmaliqueo)
+* [PHP, frameworks, Yii2](http://slides.rmcreative.ru/2013/php-frameworks-yii2-en/#/) by [Alexander Makarov](http://rmcreative.ru/author)
+* [PHP, frameworks, Yii2 - In Persian](http://yii2.swsco.ir/#/) by [Seyed Sajjad Shahcheragean](http://shgn.ir)
+* [Groovy - Com exemplos](http://mosampaio.github.io/groovy-workshop) by [@mosampaio](https://github.com/mosampaio)
+* [Mathematics Videos presented in a video box](http://www.echteinfach.tv/videobox/) by [Echt Einfach TV](http://www.echteinfach.tv/) (implemented loading of youtube iframes only when slide appears)
+* [Bootstrapping Groovy](http://P7h.github.io/Groovy) by Prashanth Babu ([@P7h](https://github.com/P7h)).
 * [Data visualization for the web with D3.js: So long pie charts](http://ptamarit.com/slides-data-viz-web-d3/) by [Pablo Tamarit](https://github.com/ptamarit) (with [D3 transitions triggered by reveal fragments](http://ptamarit.com/slides-data-viz-web-d3/en/#/example-bind-result) (for a generic solution, give a try to the [reveal.js d3js plugin](https://github.com/jlegewie/reveal.js-d3js-plugin)))
 * [Introduction to Big Data: Using Hadoop and MapReduce](http://rodxavier.github.io/acm-big-data/#/) by [Rod Xavier Bondoc](https://twitter.com/rodxavier14)
 * [Open source vs open data](http://jehb.github.io/presentations/todd2014/) by [@jehb](http://www.twitter.com/jehb)
 * [Instalación y arranque de la máquina virtual de Tegnix](http://www.ciges.net/revealjs_demo) by [@Ciges](http://www.ciges.net). In Spanish, first lesson of a course for a IT School and Consultancy called [Tegnix](http://www.tegnix.com/)
 * [OpenStreetMap for developers](http://cortesimone.github.io/slide-opengeodata-roma-2014/) by [Simone Cortesi](http://cortesi.com). In English, aimed at GIS professionals interested in the OSM world.
 * [Reduction of continuous SO(2) symmetry of spatially extended systems](http://www.cns.gatech.edu/~burak/presentations/slice/index.html#/) by [Nazmi Burak Budanur](http://www.cns.gatech.edu/~burak/). A scientific presentation with rotatable 3D figures generated using Pre3d.
-* [Information Technology Project experience] 
-  (http://slides.com/rasendrankirushan/project-experience-itp-2013) by Rasendran Kirushan
+* [Information Technology Project experience](http://slides.com/rasendrankirushan/project-experience-itp-2013) by Rasendran Kirushan
 * [Event Store JVM client](http://t3hnar.github.io/eventstore-jvm-client-slides) by [Yaroslav Klymko](https://github.com/t3hnar)
 * [Introduction to MQTT protocol](http://amorenoc.github.io/mqtt-slides) by Alexandre Moreno
 * 4 Data-Visualization Presentations by [@MaxCRoser](https://twitter.com/MaxCRoser): 
@@ -154,7 +153,7 @@ Feel free to edit this page and add your own presentations below:
 * [Multi-Level Annotation of Natural Scenes](http://aytic.github.io/Multi-Level-Annotation) by [@aytic](https://github.com/aytic)
 * [Portfolio of a visual designer](http://marinaroot.github.io/) by [@marinaroot](https://github.com/marinaroot) (contains custom menu + [open-sourced on github](https://github.com/marinaroot/marinaroot.github.io))
 * [Portfolio of a multidisciplinary designer](http://evgeny-romanchenko.com/)
-* [SaltStack: Modern Infrastructure Management (German)] (http://hoebel.net/presentations_archive/saltstack/saltstack.html) by [@xenuser](https://github.com/xenuser)
+* [SaltStack: Modern Infrastructure Management (German)](http://hoebel.net/presentations_archive/saltstack/saltstack.html) by [@xenuser](https://github.com/xenuser)
 * [Internet-Marketing-A Case Study on Q-Telecoms Marketing Technique-Greek Language](https://bill-mpakas.github.io/Digital-Marketing-reveal/#/)
 * [Introduction to jsrsasign: free pure JavaScript cryptography library](https://kjur.github.io/jsrsasign/slide_e/) by [@kjur](https://twitter.com/kjur)
 * [Introduction to DigiDoki: On demand phone repair (تعمیر موبایل در محل)](http://digidoki.com/digidoci-intro@/) by [DPQ](http://dpq.co.ir)
