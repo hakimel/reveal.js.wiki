@@ -167,3 +167,4 @@ Feel free to edit this page and add your own presentations below:
 * A summary of [*Traction: How Any Startup Can Achieve Explosive Customer Growth*](https://smaroukis.github.io/traction_summary) by [Spencer Maroukis](https://github.com/smaroukis) for [Edible](https://www.edibleproject.io)
 * [Open Educational Resources for a course on Operating Systems](https://oer.gitlab.io/OS/) by [Jens Lechtenbörger](https://gitlab.com/lechten)
 * [How to create presentations with emacs-reveal](https://oer.gitlab.io/emacs-reveal-howto/howto.html) by [Jens Lechtenbörger](https://gitlab.com/lechten)
+* [How to MicroPython](https://fragmuffin.github.io/howto-micropython) by [@fragmuffin](https://github.com/fragmuffin/)
