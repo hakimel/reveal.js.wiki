@@ -23,6 +23,8 @@ A collection of plugins https://github.com/rajgoel/reveal.js-plugins/ including:
 D3.js plugin to embed dynamic visualizations with transitions triggered by slide navigation ([Demo](http://jlegewie.com/reveal.js-d3js-plugin/demo/index.html#/))
 https://github.com/jlegewie/reveal.js-d3js-plugin
 
+Plugin to add diagrams with transitions triggered by slide navigation, based on `D3.js` ([Demo](https://teone.github.io/reveal.js-diagram-plugin/demo/#/)) https://github.com/teone/reveal.js-diagram-plugin
+
 Slide accessibility plugin  
 https://github.com/marcysutton/reveal-a11y
 
