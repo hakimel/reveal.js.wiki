@@ -156,6 +156,7 @@ Useful tools for working with reveal.js.
 - [markdown-presenter.html](https://rajgoel.github.io/reveal.js-demos/markdown-presenter.html) A reveal.js presentation allowing to load and present local markdown files such as [this one](https://rajgoel.github.io/reveal.js-demos/example.md).
 - [GitPitch](https://github.com/gitpitch/gitpitch) just markdown then git-commit on any branch within a GitHub, GitLab, BitBucket, GitBucket, Gitea or Gogs repo for instant online and offline presentations.
 - [emacs-reveal](https://gitlab.com/oer/emacs-reveal) Generate reveal.js presentations with audio explanations as OER from simple texts in Org Mode with GNU Emacs
+- [deveal](https://github.com/fabrejc/deveal) A reveal.js helper tool to create and manage a presentation using templates and parameters files
 
 ## Hardware
 
