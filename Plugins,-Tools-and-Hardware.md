@@ -138,6 +138,9 @@ and demo: https://jamjolu.github.io/tts_basics_for_revealjs
 Badges - Add badges to you code snippets (or other stuff)
 https://github.com/ThomasWeinert/reveal-badges 
 
+Spotlight - Allows to highlight the current mouse position with a spotlight
+https://github.com/denniskniep/reveal.js-plugin-spotlight
+
 ## Tools
 Useful tools for working with reveal.js.
 
