@@ -141,6 +141,9 @@ https://github.com/ThomasWeinert/reveal-badges
 Spotlight - Allows to highlight the current mouse position with a spotlight
 https://github.com/denniskniep/reveal.js-plugin-spotlight
 
+Dummy-Mouse-Pointer - Create a presentation pointer tracking mouse movement
+https://github.com/caiofcm/plugin-revealjs-mouse-pointer
+
 ## Tools
 Useful tools for working with reveal.js.
 
