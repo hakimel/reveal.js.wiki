@@ -126,9 +126,13 @@ Add badges to your code snippets (or other stuff)
 [Spotlight](https://github.com/denniskniep/reveal.js-plugin-spotlight):
 Allows to highlight the current mouse position with a spotlight
 
-
 [Dummy-Mouse-Pointer](https://github.com/caiofcm/plugin-revealjs-mouse-pointer):
 Create a presentation pointer tracking mouse movement
+
+[Typed](https://github.com/caiofcm/plugin-revealjs-mouse-pointer):
+Implement a typewriter effect using Type.js:
+- [Demo](https://peter-doherty.github.io/reveal.js-typed)
+- [Github](https://github.com/peter-doherty/reveal.js-typed)
 
 ## Tools
 Useful tools for working with reveal.js.
