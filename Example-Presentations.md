@@ -11,6 +11,7 @@ Feel free to edit this page and add your own presentations below:
 * A [presenter for markdown files](https://rajgoel.github.io/reveal.js-demos/markdown-presenter.html) such as [this one](https://rajgoel.github.io/reveal.js-demos/example.md)
 * [Untangling the hairball](johnguerra.co/slides/untanglingTheHairball/#/), [John Alexis Guerra Gómez](http://twitter.com/duto_guerra) talk at [OpenVisConf 2017](https://openvisconf.com/#jgomez-video-item).
 * [ActivityWatch | Log what you do on your computer. Simple, extensible, no third parties.](http://activitywatch.net/slides/) by [@ErikBjare](https://github.com/ErikBjare)
+* [Accessible Web](https://darekkay.github.io/presentations/accessible-web/index.html#/) by [Darek Kay](https://github.com/darekkay/)
 * [Symbolic Regression on Network Properties](https://www.nas.ewi.tudelft.nl/people/mmaertens/presentations/symbreg/symbreg.html) by [@CoolRunning](https://github.com/CoolRunning)
 * [Summer of Secure Code - Minimum Viable Gala 2016](http://slides.com/evilon/ouspg-open-2016/) by [@evilon](https://github.com/evilon)
 * [The quest for insights, the true objective of big data](http://infovis.co/bigDataQuest/) by [John Alexis Guerra Gómez](https://github.com/john-guerra) 
