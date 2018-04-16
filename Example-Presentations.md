@@ -171,3 +171,4 @@ Feel free to edit this page and add your own presentations below:
 * [An Introduction to ASP.NET Core, New microsoft leading web framework!](https://ashkan-rmk.github.io/asp-net-presentation/) by [Ashkan Rahmani](https://github.com/Ashkan-rmk)
 * [Cloudeebus](http://01org.github.io/cloudeebus/FOSDEM2013/#/) DBUS proxies for Javascript (FOSDEM 2013)
 * [Unix friendly template](https://github.com/alejandrogallo/reveal-template) Simple template for users that only want to use a Makefile and latex-like presentations.
+* [Bitcoin and the blockchain](https://bitcoin.aeonbits.org/) by [@lviggiano](https://github.com/lviggiano/)
