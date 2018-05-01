@@ -1,7 +1,7 @@
 ## Plugins
 A list of reveal.js plugins. Feel free to add your own!
 
-[pubnub-remote-control-plugin](reveal-js-pubnub-remote-control-plugin): Remote control a presentation using a web page or a Telegram bot via PubNub API.
+[pubnub-remote-control-plugin](https://www.pubnub.com/blog/2016-12-09-realtime-presentation-remote-control-using-reveal.js-and-pubnub/): Remote control a presentation using a web page or a Telegram bot via PubNub API.
 
 [menu](https://github.com/denehyg/reveal.js-menu): A slideout menu to quickly jump to any slide by title. Also optionally changes the theme and sets the default transition. ([Demo](https://denehyg.github.io/reveal.js-menu))
 
