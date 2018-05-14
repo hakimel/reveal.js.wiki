@@ -39,7 +39,7 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [revealremote](https://github.com/crossbario/crossbar-examples/tree/master/iotcookbook/device/browser/revealremote): Control your reveal.js presentation from a browser on any device with network connectivity
 
-[remeal](https://github.com/dmitry-korolev/remeal): Fully featured remote control tool in your hand.
+[remeal](https://github.com/dmitry-korolev/remeal): Fully featured customizable remote control application.
 
 [wave-plugin](https://github.com/functino/reveal.js-wave-plugin): Advance through your reveal.js presentation slides by waving in front of your webcam ([Demo](http://functino.github.com/reveal.js-wave-plugin/))  
 
