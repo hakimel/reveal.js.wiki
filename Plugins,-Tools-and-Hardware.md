@@ -21,6 +21,8 @@ A list of reveal.js plugins. Feel free to add your own!
 - [spreadsheet](https://github.com/rajgoel/reveal.js-plugins/tree/master/spreadsheet) :
  A plugin for adding Excel-like spreadsheets with formulas ([Demo](https://rajgoel.github.io/reveal.js-demos/spreadsheet-demo.html))
 
+[remeal](https://github.com/dmitry-korolev/remeal): Fully featured customizable remote control application.
+
 [d3js-plugin](https://github.com/jlegewie/reveal.js-d3js-plugin) D3.js plugin to embed dynamic visualizations with transitions triggered by slide navigation ([Demo](http://jlegewie.com/reveal.js-d3js-plugin/demo/index.html#/))
 
 [RevealVizScroll](https://github.com/john-guerra/revealVizScrollyteling): a plugin to create d3 visualizations similar to scrollytelling that transition nicely on your slides.  ([Demo](https://john-guerra.github.io/revealVizScrollyteling/examples/) [Bigger Demo](http://johnguerra.co/slides/untanglingTheHairball))
@@ -38,8 +40,6 @@ A list of reveal.js plugins. Feel free to add your own!
 [notell](https://github.com/ysmood/notell): Control reveal.js remotely from another browser tab or device  
 
 [revealremote](https://github.com/crossbario/crossbar-examples/tree/master/iotcookbook/device/browser/revealremote): Control your reveal.js presentation from a browser on any device with network connectivity
-
-[remeal](https://github.com/dmitry-korolev/remeal): Fully featured customizable remote control application.
 
 [wave-plugin](https://github.com/functino/reveal.js-wave-plugin): Advance through your reveal.js presentation slides by waving in front of your webcam ([Demo](http://functino.github.com/reveal.js-wave-plugin/))  
 
