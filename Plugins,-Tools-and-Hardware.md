@@ -21,7 +21,7 @@ A list of reveal.js plugins. Feel free to add your own!
 - [spreadsheet](https://github.com/rajgoel/reveal.js-plugins/tree/master/spreadsheet) :
  A plugin for adding Excel-like spreadsheets with formulas ([Demo](https://rajgoel.github.io/reveal.js-demos/spreadsheet-demo.html))
 
-[remeal](https://github.com/dmitry-korolev/remeal): Fully featured customizable remote control application.
+[remeal](https://github.com/dmitry-korolev/remeal): Fully featured customizable remote control tool. Powerful yet extremely simple in use.
 
 [d3js-plugin](https://github.com/jlegewie/reveal.js-d3js-plugin) D3.js plugin to embed dynamic visualizations with transitions triggered by slide navigation ([Demo](http://jlegewie.com/reveal.js-d3js-plugin/demo/index.html#/))
 
