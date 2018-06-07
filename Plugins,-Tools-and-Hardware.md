@@ -33,6 +33,12 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [a11y](https://github.com/marcysutton/reveal-a11y): Slide accessibility plugin  
 
+[AltMode](https://github.com/McShelby/reveal-altmode): Switch between multiple alternative configuartion presets eg. screen and presentation mode, day and night mode, etc. buy pressing a shortcut.
+
+[HelpButton](https://github.com/McShelby/reveal-helpbutton): Open the help screen by pressing a button.
+
+[ThemeOverride](https://github.com/McShelby/reveal-themeoverride): Override the themes of reveal.js and highlight.js 
+
 [animate](https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate): A plugin for animated svg  ([Demo](http://courses.telematique.eu/reveal.js-animate/index.html#/20))
 
 [fullscreen-img](https://github.com/chrismetcalf/reveal.js-fullscreen-img): Use fullscreen images in slides (note there are several versions of this plugin floating about)
