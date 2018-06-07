@@ -33,6 +33,8 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [a11y](https://github.com/marcysutton/reveal-a11y): Slide accessibility plugin  
 
+[PdfExport](https://github.com/McShelby/reveal-pdfexport): Easly switch between screen and the built-in PDF export mode. 
+
 [AltMode](https://github.com/McShelby/reveal-altmode): Switch between multiple alternative configuartion presets eg. screen and presentation mode, day and night mode, etc. buy pressing a shortcut.
 
 [HelpButton](https://github.com/McShelby/reveal-helpbutton): Open the help screen by pressing a button.
