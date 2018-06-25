@@ -142,6 +142,9 @@ Create a presentation pointer tracking mouse movement
 [Typed](https://github.com/peter-doherty/reveal.js-typed):
 Implement a typewriter effect using Type.js - [Demo](https://peter-doherty.github.io/reveal.js-typed) and [Github](https://github.com/peter-doherty/reveal.js-typed)
 
+[Quizzes](https://gitlab.com/schaepermeier/reveal.js-quiz):
+Include simple, dynamic quizzes in your reveal.js presentation - [Demo](http://schaepermeier.gitlab.io/reveal-quiz-demo/demo.html)
+
 ## Tools
 Useful tools for working with reveal.js.
 
