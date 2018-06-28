@@ -167,6 +167,7 @@ Useful tools for working with reveal.js.
 - [emacs-reveal](https://gitlab.com/oer/emacs-reveal) Generate reveal.js presentations with audio explanations as OER from simple texts in Org Mode with GNU Emacs
 - [deveal](https://github.com/fabrejc/deveal) A reveal.js helper tool to create and manage a presentation using templates and parameters files
 - [AwesomeSlides](https://github.com/cliffe/AwesomeSlides) makes awesome HTML5/CSS slides by converting slides made with LibreOffice. Output slides are based on Reveal.js with the AwesomeSlides plugin, which applies fancy CSS themes to slides.
+- [reveal-hugo](https://dzello.com/reveal-hugo) is a complete Hugo theme for Reveal.js with a clean, intuitive way to organize slide content.
 
 ## Hardware
 
