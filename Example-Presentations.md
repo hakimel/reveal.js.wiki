@@ -15,6 +15,7 @@ Feel free to edit this page and add your own presentations below:
 * [Symbolic Regression on Network Properties](https://www.nas.ewi.tudelft.nl/people/mmaertens/presentations/symbreg/symbreg.html) by [@CoolRunning](https://github.com/CoolRunning)
 * [Summer of Secure Code - Minimum Viable Gala 2016](http://slides.com/evilon/ouspg-open-2016/) by [@evilon](https://github.com/evilon)
 * [The quest for insights, the true objective of big data](http://infovis.co/bigDataQuest/) by [John Alexis Guerra Gómez](https://github.com/john-guerra) 
+* [Usability Testing to Improve Online Learning](http://dev.ohheybrian.com/usability/#/) by [Brian Bennett](https://ohheybrian.com)
 * [Introduction to javascript and max/msp with javascript](http://hems.io/max.js)
 * [The Arab Uprisings Five Years On](http://www.cfr.org/middle-east-and-north-africa/arab-uprisings-five-years/p37375)
 * [Custom Lint rules - Improve your code quality with dedicated conventions](http://a11n.github.io/lint-workshop-slides/) by [André Diermann](https://github.com/a11n) at [Droidcon Berlin 2015](http://droidcon.de)
