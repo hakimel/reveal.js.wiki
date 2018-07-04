@@ -145,6 +145,9 @@ Implement a typewriter effect using Type.js - [Demo](https://peter-doherty.githu
 [Quizzes](https://gitlab.com/schaepermeier/reveal.js-quiz):
 Include simple, dynamic quizzes in your reveal.js presentation - [Demo](http://schaepermeier.gitlab.io/reveal-quiz-demo/demo.html)
 
+[Mapbox-GL](https://github.com/lipov3cz3k/reveal.js-mapbox-gl-plugin):
+Embed interactive map slides- [Demo](https://lipov3cz3k.github.io/reveal.js-mapbox-gl-plugin/)
+
 ## Tools
 Useful tools for working with reveal.js.
 
