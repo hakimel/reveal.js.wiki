@@ -148,6 +148,9 @@ Include simple, dynamic quizzes in your reveal.js presentation - [Demo](http://s
 [Mapbox-GL](https://github.com/lipov3cz3k/reveal.js-mapbox-gl-plugin):
 Embed interactive map slides- [Demo](https://lipov3cz3k.github.io/reveal.js-mapbox-gl-plugin/)
 
+[zero-index-main](https://github.com/dopplerDistortion/reveal.js-zero-index-main):
+This plugin sets your vertical 0 index as your main deck. Whenever you change your slide horizontally your vertical index will be set to zero.
+
 ## Tools
 Useful tools for working with reveal.js.
 
