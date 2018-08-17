@@ -173,3 +173,4 @@ Feel free to edit this page and add your own presentations below:
 * [Unix friendly template](https://github.com/alejandrogallo/reveal-template) Simple template for users that only want to use a Makefile and latex-like presentations.
 * [Bitcoin and the blockchain](https://bitcoin.aeonbits.org/) by [@lviggiano](https://github.com/lviggiano/)
 * [Rendering at Scale with Chrome Debugging Protocol](https://paambaati.github.io/rendering-at-scale/) by [GP](https://twitter.com/thundubeedi)
+* [Fragrance Compounding](http://kevaitr.surge.sh/) by [Rohit Goswami (HaoZeke)](https://github.com/HaoZeke)
