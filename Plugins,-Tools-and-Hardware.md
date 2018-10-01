@@ -72,6 +72,8 @@ A list of reveal.js plugins. Feel free to add your own!
 [TOC-Progress](https://github.com/e-gor/Reveal.js-TOC-Progress):
 LaTeX Beamer-like progress indicator according to table of contents. ([Demo](https://e-gor.github.io/Reveal.js-TOC-Progress/demo))
 
+[reveal.js-tableofcontents](https://github.com/naamor/reveal.js-tableofcontents): A table of contents plugin to generate automatically a table of contents slide.
+
 [Title-Footer](https://github.com/e-gor/Reveal.js-Title-Footer)
 Footer showing title of presentation. ([Demo](https://e-gor.github.io/Reveal.js-Title-Footer/demo))
 
