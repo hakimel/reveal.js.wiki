@@ -74,6 +74,8 @@ LaTeX Beamer-like progress indicator according to table of contents. ([Demo](htt
 
 [reveal.js-tableofcontents](https://github.com/naamor/reveal.js-tableofcontents): A table of contents plugin to generate automatically a table of contents slide.
 
+[reveal.js-symbol-per-slide-progress](https://github.com/naamor/reveal.js-symbol-per-slide-progress): An alternative progress plugin to show every slide as single symbol and the symbol of the current active slide in a different color.
+
 [Title-Footer](https://github.com/e-gor/Reveal.js-Title-Footer)
 Footer showing title of presentation. ([Demo](https://e-gor.github.io/Reveal.js-Title-Footer/demo))
 
