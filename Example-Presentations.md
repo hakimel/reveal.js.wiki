@@ -57,7 +57,6 @@ Feel free to edit this page and add your own presentations below:
 * [PhoneGap Pain Points](http://phonegap-pain-points.appspot.com/) by [Pamela Fox](https://github.com/pamelafox)
 * [UX Training](http://talks.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
 * [Ocean Geodesign Using Real-Time Web Technologies](http://mcclintock-lab.github.com/esri-uc-presentation-2012/#/)
-* [Presentation for a new Streetsoccer urban game (in French)](http://www.photonautes-associes.fr/streetsoccer/siteV2/) by [Bruno auvergne](https://twitter.com/Photonautes)
 * [Design For Programmers](http://www.adidahiya.com/design.html)
 * [Pure, functional JavaScript](http://cjohansen.no/talks/2012/javazone/) ([video](http://vimeo.com/49384334)) by [Christian Johansen](https://github.com/cjohansen)
 * [Writing Awesome Code](http://slides.drublic.de/awesome-code/)
@@ -87,7 +86,6 @@ Feel free to edit this page and add your own presentations below:
 * [I Didn't Know My Browser Can Do That!](http://blattchat.com/presos/MyBrowserCanDoThat/) by Alan Greenblatt
 * [Big web app? Compile it!](http://kripken.github.io/mloc_emscripten_talk/) by Alon Zakai
 * [Blueseed](http://blueseed.co/presentations/startups.html) - the visa-free startup ship for entrepreneurs, by [Dan Dascalescu](http://dandascalescu.com)
-* [AngularJS 1.2 Animation Changes](http://slides.yearofmoo.com/1-2-animations-presentation/index.html) by Matias Niemelä
 * [Using NodeJS to automate build and deploy - BrazilJS 2013](http://bitbonsai.com/braziljs2013) by Mauricio Wolff (@bitbonsai)
 * [JSR-352, Spring Batch, and You - SpringOne2GX 2013](http://mminella.github.io/jsr352-springbatch-and-you/) by [Michael Minella](https://github.com/mminella) - [@michaelminella](http://twitter.com/michaelminella)
 * [Sample scientific talk](https://www.cfa.harvard.edu/~pwilliam/htmltalk/#/13) (on magnetism in small stars) by [Peter Williams](https://github.com/pkgw) — with [pdf.js](https://github.com/mozilla/pdf.js) integration example and a few other customizations
