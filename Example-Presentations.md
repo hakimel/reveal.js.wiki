@@ -44,7 +44,6 @@ Feel free to edit this page and add your own presentations below:
 * [Elasticsearch](http://spinscale.github.com/elasticsearch/2012-03-jugm.html) by [@spinscale](http://twitter.com/spinscale)
 * [JavaScript Tooling](http://dl.dropbox.com/u/39519/talks/jsconf-tools/index.html) by [Paul Irish](https://github.com/paulirish)
 * [High Performance JS and CSS](http://khan4019.github.io/HighPerformanceJSandCSS/#/) by [Md khan](https://github.com/khan4019/HighPerformanceJSandCSS)
-* [The Graphical Web: Fostering Creativity](http://vhardy.github.com/presentations/html5-community-meet-up-2012/) by [Vincent Hardy](https://github.com/vhardy)
 * [Mobile Web Programming is a Bloody Mess](http://westcoastlogic.com/slides/debug-mobile/) by [Brian LeRoux](https://github.com/brianleroux)
 * [Bio Database Access and Sequence Alignment](http://www.philipbjorge.com/bioinformatics-presentation/) by [Philip Bjorge](https://github.com/philipbjorge)
 * [Web vs Native](http://prez.mahemoff.com/state-native/) by [Michael Mahemoff](https://github.com/mahemoff)
@@ -63,7 +62,6 @@ Feel free to edit this page and add your own presentations below:
 * [The State of JavaScript](http://brendaneich.github.com/Strange-Loop-2012/) by [Brendan Eich](https://github.com/brendaneich)
 * [Javascript : techniques de compression de code](http://ehouais.net/talks/2012/javascript-demos) (french) by [Philippe Deschaseaux](https://twitter.com/ehouais)
 * [Backbone.js](http://www.rvl.io/mindelusions/backbonejs) by [Anthony Decena](https://github.com/mindelusions)
-* [Teaching Nodebots to Walk, with JavaScript](https://dl.dropbox.com/u/3531958/empirejs/index.html) by [Rick Waldron](http://github.com/rwldrn) at EmpireJS
 * [JavaScript: The Real Bad Parts](http://johnkpaul.github.com/presentations/empirejs/javascript-bad-parts/) by [John K. Paul](https://github.com/johnkpaul) at EmpireJS
 * [Future Friendly Web Design for Libraries](http://www.ns4lib.com/talks/future-friendly) by [Michael Schofield](https://github.com/michaelschofield)
 * [Showcasing mobile websites for vacation in Germany](http://www.accessio.mobi/rvl/urlaub-deutschland.cfm) by [Eckard Ritter](https://github.com/xsmobi)
