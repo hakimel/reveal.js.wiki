@@ -155,6 +155,8 @@ Embed interactive map slides- [Demo](https://lipov3cz3k.github.io/reveal.js-mapb
 [zero-index-main](https://github.com/dopplerDistortion/reveal.js-zero-index-main):
 This plugin sets your vertical 0 index as your main deck. Whenever you change your slide horizontally your vertical index will be set to zero.
 
+[Skip fragments](https://github.com/PiDayDev/reveal-skip-fragments): This plugin lets you skip all fragments on a slide by pressing a shortcut key.
+
 ## Tools
 Useful tools for working with reveal.js.
 
