@@ -148,6 +148,9 @@ Allows to highlight the current mouse position with a spotlight
 [Dummy-Mouse-Pointer](https://github.com/caiofcm/plugin-revealjs-mouse-pointer):
 Create a presentation pointer tracking mouse movement
 
+[notes-pointer](https://github.com/dougalsutherland/reveal.js-notes-pointer):
+A mouse-based "laser pointer" like `spotlight` and `mouse-pointer`, but that lets you point in the speaker view
+
 [Typed](https://github.com/peter-doherty/reveal.js-typed):
 Implement a typewriter effect using Type.js - [Demo](https://peter-doherty.github.io/reveal.js-typed) and [Github](https://github.com/peter-doherty/reveal.js-typed)
 
