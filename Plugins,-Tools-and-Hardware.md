@@ -215,3 +215,8 @@ Should just work as an USB mouse/keyboard. Tested on Linux.
 - Mouse pointer, mouse left-click (but conveniently disabled when using the directional keys)
 - No ESC (expose mode) or darken-screen
 - Nice small USB dongle
+
+
+**MINIX NEO A2 Lite** (successor to MINIX NEO M1)
+
+Drawback: it has a lot of ways to mess things up (aka too many buttons), and a USB dongle that looks easy to lose... but I tried it on my Ubuntu 18.04 system, and it "just works!"
