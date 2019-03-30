@@ -165,7 +165,9 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [Skip fragments](https://github.com/PiDayDev/reveal-skip-fragments): This plugin lets you skip all fragments on a slide by pressing a shortcut key.
 
-[Simple menu](https://github.com/Martinomagnifico/reveal.js-simplemenu): A simple plugin for a menubar. It checks if a slide is in a 'chapter' and sets the active state in that menu. ([Demo](https://martinomagnifico.github.io/reveal.js-simplemenu/demo.html))
+[Simple menu](https://github.com/martinomagnifico/reveal.js-simplemenu): A simple plugin for a menubar. It checks if a slide is in a 'chapter' and sets the active state in that menu. ([Demo](https://martinomagnifico.github.io/reveal.js-simplemenu/demo.html))
+
+[Simple menu](https://github.com/martinomagnifico/reveal.js-appearance): A plugin that animates elements sequentially like in Powerpoint, using Animate.css. It holds off the animation until the slide is done transitioning. ([Demo](https://martinomagnifico.github.io/reveal.js-appearance/demo.html))
 
 
 
