@@ -171,6 +171,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [Appearance](https://github.com/martinomagnifico/reveal.js-appearance): A plugin that animates elements sequentially like in Powerpoint, using Animate.css. It uses the Transit.js plugin to hold off the animation until the slide is done transitioning. ([Demo](https://martinomagnifico.github.io/reveal.js-appearance/demo.html))
 
+[fsbutton](https://github.com/Martinomagnifico/reveal.js-fsbutton): A plugin for a button or other element that enters or exits fullscreen, and toggles classes on elements. ([Demo](https://github.com/Martinomagnifico/reveal.js-fsbutton/demo.html))
 
 
 ## Tools
