@@ -173,6 +173,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [FsFx](https://github.com/Martinomagnifico/reveal.js-fsfx): A plugin for a button or other element that enters or exits fullscreen, and toggles classes on elements. ([Demo](https://martinomagnifico.github.io/reveal.js-fsfx/demo.html))
 
+[Verticator](https://github.com/Martinomagnifico/reveal.js-verticator): A plugin that adds indicators to show the amount of slides in a vertical stack. Similar to the indicators at fullPage.js. ([Demo](https://martinomagnifico.github.io/reveal.js-verticator/demo.html))
+
 
 ## Tools
 Useful tools for working with reveal.js.
