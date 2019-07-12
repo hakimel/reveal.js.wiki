@@ -66,7 +66,7 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [math-katex-plugin](https://github.com/j13z/reveal.js-math-katex-plugin) Formula rendering with KaTeX (instead of MathJax)
 
-[code-focus](https://github.com/demoneaux/reveal-code-focus ): Focus on specific lines of code blocks. ([Demo](https://demoneaux.github.io/reveal-code-focus/))
+[code-focus](https://github.com/demoneaux/reveal-code-focus ): Focus on specific lines of code blocks. ([Demo](https://bnjmnt4n.github.io/reveal-code-focus/))
 
 [jump-plugin](https://github.com/SethosII/reveal.js-jump-plugin): Jump between slides by typing the number followed by enter
 
