@@ -175,6 +175,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [Verticator](https://github.com/Martinomagnifico/reveal.js-verticator): A plugin that adds indicators to show the amount of slides in a vertical stack. Similar to the indicators at fullPage.js. ([Demo](https://martinomagnifico.github.io/reveal.js-verticator/demo.html))
 
+[Fontsfirst](https://github.com/Martinomagnifico/reveal.js-fontsfirst): A plugin that makes sure that remote or selfhosted fonts are loaded before initialising Reveal.js. If your audience uses an Adblocker and they do not see your Google font, use this plugin. ([Demo](https://martinomagnifico.github.io/reveal.js-fontsfirst/demo.html))
+
 
 ## Tools
 Useful tools for working with reveal.js.
