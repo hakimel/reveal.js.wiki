@@ -177,6 +177,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [Fontsfirst](https://github.com/Martinomagnifico/reveal.js-fontsfirst): A plugin that makes sure that remote or selfhosted fonts are loaded before initialising Reveal.js. If your audience uses an Adblocker and they do not see your Google font, use this plugin. ([Demo](https://martinomagnifico.github.io/reveal.js-fontsfirst/demo.html))
 
+[Relativenumber](https://github.com/martinomagnifico/reveal.js-relativenumber): A simple plugin to get the slide number at a desired location. For example, in a menu bar. ([Demo](https://martinomagnifico.github.io/reveal.js-relativenumber/demo.html))
 
 ## Tools
 Useful tools for working with reveal.js.
