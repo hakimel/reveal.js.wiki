@@ -6,6 +6,9 @@ Featured:
 * [Functional Programming in 5 Minutes](http://slid.es/gsklee/functional-programming-in-5-minutes) by [@gsklee](http://twitter.com/gsklee)
 
 Feel free to edit this page and add your own presentations below:
+
+* An [Introduction to Rakeback](https://poker-rakeback.com/rakeback-guide/
+) using RevealJS
 * A [Machine Learning approach to explore radiation damage (physics) database](https://haptork.github.io/csaransh/presentation/index.html) presented at [MoD-PMI 2019](http://dpc.nifs.ac.jp/dkato/MoD-PMI2019/) by [@haptork](https://github.com/haptork) — with 3D interactive animations, interactive plots and audio slides.
 * A [100-slides-presentation about a digital trace scoring system for cyber security purpose](http://bit.ly/g2score) by [@cgi1](https://github.com/cgi1)
 * A [presenter for markdown files](https://rajgoel.github.io/reveal.js-demos/markdown-presenter.html) such as [this one](https://rajgoel.github.io/reveal.js-demos/example.md)
