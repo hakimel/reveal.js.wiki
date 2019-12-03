@@ -60,6 +60,8 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [tagcloud-plugin](https://github.com/sebhildebrandt/reveal.js-tagcloud-plugin): Tagcloud generator  
 
+[reveal-wordcloud](https://gitlab.com/andersjohansson/reveal-wordcloud): Wordcloud generator using [wordcloud2.js](https://github.com/timdream/wordcloud2.js) for beautiful wordclouds.
+
 [per-slide theme override](https://gist.github.com/jbrown123/9445384733c9f289d6e8): Custom theme per slide using `data-theme`
 
 [otf-fragment-order](https://github.com/Sonaryr/reveal.js-otf-fragment-order): Make fragments appear in an order of your choosing while giving the presentation
