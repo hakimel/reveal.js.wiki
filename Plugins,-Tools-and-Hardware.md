@@ -183,6 +183,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [PlantsUML](https://github.com/jschildgen/reveal.js-plantuml-plugin): A plugin to write PlantsUML text-diagram descriptions into slides to generate class, sequence, or other UML diagrams, Entity-Relationship diagrams, and much more. 
 
+[reveal-plantuml](https://reveal-plantuml.github.io/): A plugin that allow using [PlantUML](https://plantuml.com/) diagrams on HTML and Markdown slides. Simply put PlantUML diagrams in code block and the plugin will do the rest.
+
 ## Tools
 Useful tools for working with reveal.js.
 
