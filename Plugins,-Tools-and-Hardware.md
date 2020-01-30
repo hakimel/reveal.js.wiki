@@ -181,6 +181,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [Relativenumber](https://github.com/martinomagnifico/reveal.js-relativenumber): A simple plugin to get the slide number at a desired location. For example, in a menu bar. ([Demo](https://martinomagnifico.github.io/reveal.js-relativenumber/demo.html))
 
+[CopyCode](https://github.com/Martinomagnifico/reveal.js-copycode): A simple plugin that automatically shows a 'copy' button in code blocks. ([Demo](https://martinomagnifico.github.io/reveal.js-copycode/demo.html))
+
 [PlantsUML](https://github.com/jschildgen/reveal.js-plantuml-plugin): A plugin to write PlantsUML text-diagram descriptions into slides to generate class, sequence, or other UML diagrams, Entity-Relationship diagrams, and much more. 
 
 [reveal-plantuml](https://reveal-plantuml.github.io/): A plugin that allow using [PlantUML](https://plantuml.com/) diagrams on HTML and Markdown slides. Simply put PlantUML diagrams in code block and the plugin will do the rest.
