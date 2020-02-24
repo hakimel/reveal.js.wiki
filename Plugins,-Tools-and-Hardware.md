@@ -1,4 +1,5 @@
 ## Plugins
+
 A list of reveal.js plugins. Feel free to add your own!
 
 
@@ -188,6 +189,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 [reveal-plantuml](https://reveal-plantuml.github.io/): A plugin that allow using [PlantUML](https://plantuml.com/) diagrams on HTML and Markdown slides. Simply put PlantUML diagrams in code block and the plugin will do the rest.
 
 ## Tools
+
 Useful tools for working with reveal.js.
 
 - [slides.com](http://slides.com) Visual editor for reveal.js, create presentations without knowing how to code.
@@ -210,6 +212,7 @@ Useful tools for working with reveal.js.
 - [deveal](https://github.com/fabrejc/deveal) A reveal.js helper tool to create and manage a presentation using templates and parameters files
 - [AwesomeSlides](https://github.com/cliffe/AwesomeSlides) makes awesome HTML5/CSS slides by converting slides made with LibreOffice. Output slides are based on Reveal.js with the AwesomeSlides plugin, which applies fancy CSS themes to slides.
 - [reveal-hugo](https://dzello.com/reveal-hugo) is a complete Hugo theme for Reveal.js with a clean, intuitive way to organize slide content.
+- [reveal.js_tpl](https://gitlab.com/salim_b/pandoc/reveal.js_tpl/), a ready-to-go file compilation to create a reveal.js presentation using [Pandoc](https://pandoc.org/).
 
 ## Hardware
 
