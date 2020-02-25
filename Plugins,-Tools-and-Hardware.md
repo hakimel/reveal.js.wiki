@@ -188,6 +188,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal-plantuml](https://reveal-plantuml.github.io/): A plugin that allow using [PlantUML](https://plantuml.com/) diagrams on HTML and Markdown slides. Simply put PlantUML diagrams in code block and the plugin will do the rest.
 
+[reveal.js-tracking](https://github.com/pantajosef/reveal.js-tracking): A plug-in that allows advanced tracking in reveal.js presentations (dwell times, link clicks, quizzes, slide transitions, etc.)
+
 ## Tools
 
 Useful tools for working with reveal.js.
@@ -213,7 +215,6 @@ Useful tools for working with reveal.js.
 - [AwesomeSlides](https://github.com/cliffe/AwesomeSlides) makes awesome HTML5/CSS slides by converting slides made with LibreOffice. Output slides are based on Reveal.js with the AwesomeSlides plugin, which applies fancy CSS themes to slides.
 - [reveal-hugo](https://dzello.com/reveal-hugo) is a complete Hugo theme for Reveal.js with a clean, intuitive way to organize slide content.
 - [reveal.js_tpl](https://gitlab.com/salim_b/pandoc/reveal.js_tpl/), a ready-to-go file compilation to create a reveal.js presentation using [Pandoc](https://pandoc.org/).
-- [reveal.js-tracking](https://github.com/pantajosef/reveal.js-tracking), a plug-in that allows advanced tracking in reveal.js presentations (dwell times, link clicks, quizzes, slide transitions, etc.)
 
 ## Hardware
 
