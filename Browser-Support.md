@@ -1,8 +1,9 @@
-As of reveal.js 4.0 we support IE11 and up.
+## reveal.js 4.0 >
+We support IE11 and any version of Edge, Safari, Firefox or Chrome released in the past two years.
 
 ***
 
-
+## reveal.js < 4.0
 Currently, reveal.js has four tiers of browser support: 
 
 1. Full support
