@@ -6,7 +6,7 @@ Featured:
 * [Functional Programming in 5 Minutes](http://slid.es/gsklee/functional-programming-in-5-minutes) by [@gsklee](http://twitter.com/gsklee)
 
 Feel free to edit this page and add your own presentations below:
-
+* [Survey analysis](https://surveypositive.com/analysis/3) by Survey Positive, with Charts and Maps.
 * An [Introduction to Rakeback](https://poker-rakeback.com/rakeback-guide/
 ) using RevealJS
 * A [Machine Learning approach to explore radiation damage (physics) database](https://haptork.github.io/csaransh/presentation/index.html) presented at [MoD-PMI 2019](http://dpc.nifs.ac.jp/dkato/MoD-PMI2019/) by [@haptork](https://github.com/haptork) — with 3D interactive animations, interactive plots and audio slides.
