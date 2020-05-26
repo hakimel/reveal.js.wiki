@@ -214,7 +214,7 @@ Useful tools for working with reveal.js.
 - [deveal](https://github.com/fabrejc/deveal) A reveal.js helper tool to create and manage a presentation using templates and parameters files
 - [AwesomeSlides](https://github.com/cliffe/AwesomeSlides) makes awesome HTML5/CSS slides by converting slides made with LibreOffice. Output slides are based on Reveal.js with the AwesomeSlides plugin, which applies fancy CSS themes to slides.
 - [reveal-hugo](https://dzello.com/reveal-hugo) is a complete Hugo theme for Reveal.js with a clean, intuitive way to organize slide content.
-- [reveal.js_tpl](https://gitlab.com/salim_b/pandoc/reveal.js_tpl/), a ready-to-go file compilation to create a reveal.js presentation using [Pandoc](https://pandoc.org/).
+- [revealjs-tpl](https://gitlab.com/salim_b/pandoc/revealjs-tpl/), a ready-to-go file compilation to create a reveal.js presentation using [Pandoc](https://pandoc.org/).
 - [Dispy](https://dispy.in), a simple graphical editor for RejealJS with managing and hosting your slides online.
 
 ## Hardware
