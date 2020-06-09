@@ -216,7 +216,7 @@ Useful tools for working with reveal.js.
 - [reveal-hugo](https://dzello.com/reveal-hugo) is a complete Hugo theme for Reveal.js with a clean, intuitive way to organize slide content.
 - [revealjs-tpl](https://gitlab.com/salim_b/pandoc/revealjs-tpl/), a ready-to-go file compilation to create a reveal.js presentation using [Pandoc](https://pandoc.org/).
 - [Dispy](https://dispy.in), a simple graphical editor for RejealJS with managing and hosting your slides online.
-
+- [MarkShow](https://mark.show), A reveal.js presenter, with live editor and upload.
 ## Hardware
 
 **Satechi SP-600 ([Amazon](http://www.amazon.com/Satechi-Smart-Pointer-Wireless-Presenter-Function/dp/B005LJMR8S))**
