@@ -219,6 +219,8 @@ Useful tools for working with reveal.js.
 - [revealjs-tpl](https://gitlab.com/salim_b/pandoc/revealjs-tpl/), a ready-to-go file compilation to create a reveal.js presentation using [Pandoc](https://pandoc.org/).
 - [Dispy](https://dispy.in), a simple graphical editor for RejealJS with managing and hosting your slides online.
 - [MarkShow](https://mark.show), A reveal.js presenter, with live editor and upload.
+- [reveal-md](https://github.com/webpro/reveal-md), reveal.js on steroids! Get beautiful reveal.js presentations from any Markdown file.
+
 ## Hardware
 
 **Satechi SP-600 ([Amazon](http://www.amazon.com/Satechi-Smart-Pointer-Wireless-Presenter-Function/dp/B005LJMR8S))**
