@@ -192,7 +192,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal-plantuml](https://reveal-plantuml.github.io/): A plugin that allow using [PlantUML](https://plantuml.com/) diagrams on HTML and Markdown slides. Simply put PlantUML diagrams in code block and the plugin will do the rest.
 
-[reveal.js-tracking](https://github.com/pantajosef/reveal.js-tracking): A plug-in that allows advanced tracking in reveal.js presentations (dwell times, link clicks, quizzes, slide transitions, etc.)
+[reveal.js-tracking](https://github.com/pantajoe/reveal.js-tracking): A plug-in that allows advanced tracking in reveal.js presentations (dwell times, link clicks, quizzes, slide transitions, etc.)
 
 [handwriting](https://github.com/satoshifuku/handwriting): A plug-in that provides simple handwriting option with a mouse, pen and touch in reveal.js presentations.
 
