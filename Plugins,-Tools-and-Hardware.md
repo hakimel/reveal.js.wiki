@@ -191,6 +191,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [handwriting](https://github.com/satoshifuku/handwriting): A plug-in that provides simple handwriting option with a mouse, pen and touch in reveal.js presentations.
 
+[reveal-compiler-explorer](https://dvirtz.github.io/reveal-compiler-explorer): Click on code snippets to open them in Compiler Explorer.
+
 ## Tools
 
 Useful tools for working with reveal.js.
