@@ -223,6 +223,7 @@ Useful tools for working with reveal.js.
 - [MarkShow](https://mark.show), A reveal.js presenter, with live editor and upload.
 - [reveal-md](https://github.com/webpro/reveal-md), reveal.js on steroids! Get beautiful reveal.js presentations from any Markdown file.
 - [RISE](https://rise.readthedocs.io/), a Jupyter Notebook extension to instantly turn your notebook into a **live** (executable) `reveal.js`-based presentation.
+- [reveal-init](https://github.com/you-create/reveal-init), a Shell script for initiating Reveal.js presentation projects.
 
 ## Hardware
 
