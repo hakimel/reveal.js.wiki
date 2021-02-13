@@ -22,7 +22,7 @@ Feel free to edit this page and add your own presentations below:
 * [The Arab Uprisings Five Years On](http://www.cfr.org/middle-east-and-north-africa/arab-uprisings-five-years/p37375)
 * [Custom Lint rules - Improve your code quality with dedicated conventions](http://a11n.github.io/lint-workshop-slides/) by [André Diermann](https://github.com/a11n) at [Droidcon Berlin 2015](http://droidcon.de)
 * [Audio slideshows with Reveal.js](http://courses.telematique.eu/audio-slideshow/) by [@rajgoel](https://github.com/rajgoel/reveal.js/tree/audio-slideshow/plugin/audio-slideshow)
-* [Innovation in Technical Communication](http://tomjohnson1492.github.io/innovation/) by [@tomjohnson](http://idratherbewriting.com/2015/03/11/reveal-js-an-html5-alternative-to-powerpoint-with-support-for-svg-graphics/)
+* [Innovation in Technical Communication](https://idratherbewriting.com/innovation/) by [@tomjohnson](http://idratherbewriting.com/2015/03/11/reveal-js-an-html5-alternative-to-powerpoint-with-support-for-svg-graphics/)
 * [Betting the Company on a Graph Database](http://aseemk.com/talks/neo4j-lessons-learned) by [@aseemk](https://github.com/aseemk)
 * [2D Transforms 101](http://legends2k.github.io/2d-transforms-101/#/) by [@legends2k](https://github.com/legends2k)
 * [You Don't Know Beans About CoffeeScript](http://aseemk.com/talks/intro-to-coffeescript) by [@aseemk](https://github.com/aseemk)
