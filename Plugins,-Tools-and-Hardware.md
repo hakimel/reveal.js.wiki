@@ -195,6 +195,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal-compiler-explorer](https://dvirtz.github.io/reveal-compiler-explorer): Click on code snippets to open them in Compiler Explorer.
 
+[reveal.js-pointer](https://github.com/burnpiro/reveal-pointer): Changes mouse into a pointer with an optional keybinding ([Demo](https://burnpiro.github.io/presentation-template/#/))
+
 ## Tools
 
 Useful tools for working with reveal.js.
