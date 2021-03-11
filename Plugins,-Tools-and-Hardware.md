@@ -26,6 +26,8 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [RevealVizScroll](https://github.com/john-guerra/revealVizScrollyteling): a plugin to create d3 visualizations similar to scrollytelling that transition nicely on your slides.  ([Demo](https://john-guerra.github.io/revealVizScrollyteling/examples/) [Bigger Demo](http://johnguerra.co/slides/untanglingTheHairball))
 
+[reveal.js-drawer](https://github.com/burnpiro/reveal-drawer): Enables you to draw over your slides, keeps drawings between slides. ([Demo](https://burnpiro.github.io/presentation-template/#/2))
+
 [diagram-plugin](https://github.com/teone/reveal.js-diagram-plugin): Plugin to add diagrams with transitions triggered by slide navigation, based on `D3.js` ([Demo](https://teone.github.io/reveal.js-diagram-plugin/demo/#/))
 
 [reveald3](https://github.com/gcalmettes/reveal.js-d3): Plugin to embed single/multiple dynamic javascript-based (D3.js, Vega, Vega-lite, Semiotic, etc ...) visualizations into slides with transitions triggered by slide navigation, with full support of reveal.js `data-fragment-index`. ([Demo](https://gcalmettes.github.io/reveal.js-d3/demo/#/))
