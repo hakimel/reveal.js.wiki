@@ -43,8 +43,6 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [ThemeOverride](https://github.com/McShelby/reveal-themeoverride): Override the themes of reveal.js and highlight.js 
 
-[animate](https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate): A plugin for animated svg  ([Demo](http://courses.telematique.eu/reveal.js-animate/index.html#/20))
-
 [fullscreen-img](https://github.com/chrismetcalf/reveal.js-fullscreen-img): Use fullscreen images in slides (note there are several versions of this plugin floating about)
 
 [notell](https://github.com/ysmood/notell): Control reveal.js remotely from another browser tab or device  
