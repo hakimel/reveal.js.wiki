@@ -168,7 +168,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [Transit](https://github.com/martinomagnifico/reveal.js-transit): A plugin that checks if slides and fragments are done transitioning. Handy for effects, images, and graphs. See the [demo](https://martinomagnifico.github.io/reveal.js-appearance/demo.html) of the Appearance.js plugin that also uses Transit.js.
 
-[Appearance](https://github.com/martinomagnifico/reveal.js-appearance): A plugin that animates elements sequentially like in Powerpoint, using Animate.css. It uses the Transit.js plugin to hold off the animation until the slide is done transitioning. ([Demo](https://martinomagnifico.github.io/reveal.js-appearance/demo.html))
+[Appearance](https://github.com/martinomagnifico/reveal.js-appearance): A plugin that animates elements sequentially like in Powerpoint, using Animate.css. ([Demo](https://martinomagnifico.github.io/reveal.js-appearance/demo.html))
 
 [FsFx](https://github.com/Martinomagnifico/reveal.js-fsfx): A plugin for a button or other element that enters or exits fullscreen, and toggles classes on elements. ([Demo](https://martinomagnifico.github.io/reveal.js-fsfx/demo.html))
 
