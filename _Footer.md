@@ -1,1 +1,0 @@
-https://github.com/hakimel/reveal.js/issues/2217#issuecomment-907003102
