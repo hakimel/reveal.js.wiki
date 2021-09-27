@@ -2,7 +2,6 @@ Explore more than 800,000 presentations on [Slides](https://slides.com) – the 
 
 Featured:
 * https://revealjs.com (An introduction to reveal.js)
-* [Visualizing 50 years of The Rolling Stones](http://vizzuality.github.com/rollingstonesmap/) by [@saleiva](http://twitter.com/saleiva)
 * [Functional Programming in 5 Minutes](http://slid.es/gsklee/functional-programming-in-5-minutes) by [@gsklee](http://twitter.com/gsklee)
 
 Feel free to edit this page and add your own presentations below:
