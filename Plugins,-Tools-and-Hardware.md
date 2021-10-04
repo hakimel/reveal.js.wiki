@@ -45,6 +45,8 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [fullscreen](https://github.com/rschmehl/reveal-plugins/tree/main/fullscreen): Display fullscreen images in the content section of slides, using the entire available window area, with options `contain` or `cover` mimicking the display behavior of background images.
 
+[attribution](https://github.com/rschmehl/reveal-plugins/tree/main/attribution): Display attribution texts in an unobtrusive way, sideways along the right edge of the viewport. When resizing the viewport or toggling full screen mode, the attribution text sticks persistently to the right edge of the viewport.
+
 [fullscreen-img](https://github.com/chrismetcalf/reveal.js-fullscreen-img): Use fullscreen images in slides (note there are several versions of this plugin floating about)
 
 [notell](https://github.com/ysmood/notell): Control reveal.js remotely from another browser tab or device  
