@@ -5,6 +5,7 @@ Featured:
 * [Functional Programming in 5 Minutes](http://slid.es/gsklee/functional-programming-in-5-minutes) by [@gsklee](http://twitter.com/gsklee)
 
 Feel free to edit this page and add your own presentations below:
+* [Dissertation Defense - MGF Zeros](https://rgivisiez.github.io/dissertation-defense/) by [Ronaldo G. M. Rodrigues](https://github.com/RGivisiez) 
 * [Make slide by Asciidoc, Markdown | Slidict](https://slidict.io) by Yusuke Abe [@newsdict](https://github.com/newsdict/)
 * [Survey analysis](https://surveypositive.com/analysis/3) by Survey Positive, with Charts and Maps.
 * An [Introduction to Rakeback](https://poker-rakeback.com/rakeback-guide/
