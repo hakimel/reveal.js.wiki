@@ -107,7 +107,7 @@ Plugin to add real-time data retrieving over MQTT to your slides.
 [sampler](https://github.com/ldionne/reveal-sampler):
 Embed code samples taken directly from source files in your slides.
 
-[PrintRevealNotes](https://gist.github.com/geek1011/1841acca111b7dbb3cd902497f255ba0):
+[PrintRevealNotes](https://gist.github.com/pgaskin/1841acca111b7dbb3cd902497f255ba0):
 Print the speaker notes from a reveal.js presentation
 
 [embed-video](https://github.com/pragdave/reveal-embed-video):
