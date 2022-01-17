@@ -1,0 +1,1 @@
+https://github.com/hakimel/reveal.js/blob/f7c59649fe9d72a148860220a66511cefd142907/.github/CONTRIBUTING.md
