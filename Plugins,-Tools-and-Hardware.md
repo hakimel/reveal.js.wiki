@@ -1,3 +1,6 @@
+### Online editor 
+If you want to create reveal.js presentations in a graphical editor, try [Slides.com](https://slides.com). It's made by reveal.js' author [@hakimel](https://github.com/hakimel).
+
 ## Plugins
 
 A list of reveal.js plugins. Feel free to add your own!
