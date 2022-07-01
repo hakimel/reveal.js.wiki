@@ -207,6 +207,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal-countdown](https://github.com/christer79/reveal_countdown): Lets you add a countdown timer to individual slides to set time limits on breaks, exercises, discussions etc. 
 
+[reveal-livecode](https://github.com/lucienimmink/RevealLiveCode): Turn hljs code into live coding. With a `data-edit` target you can amaze your audience with live coding.
+
 ## Tools
 
 Useful tools for working with reveal.js.
