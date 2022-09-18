@@ -177,7 +177,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 [Skip fragments](https://github.com/PiDayDev/reveal-skip-fragments): This plugin lets you skip all fragments on a slide by pressing a shortcut key.
 
 [Martino's plugins](https://martinomagnifico.github.io) ([overview page](https://martinomagnifico.github.io)): a collection including:
-- [Simple menu](https://github.com/martinomagnifico/reveal.js-simplemenu): A simple plugin for a menubar. It checks if a slide is in a 'chapter' and sets the active state in that menu. ([Demo](https://martinomagnifico.github.io/reveal.js-simplemenu/demo.html))
+- [Simple menu](https://github.com/martinomagnifico/reveal.js-simplemenu): A simple plugin for a menubar or a header or footer with an auto-generated menu. It checks if a slide is in a 'chapter' and sets the active state in that menu. ([Demo](https://martinomagnifico.github.io/reveal.js-simplemenu/demo.html))
 - [Appearance](https://github.com/martinomagnifico/reveal.js-appearance): A plugin that animates elements sequentially like in Powerpoint, using Animate.css. ([Demo](https://martinomagnifico.github.io/reveal.js-appearance/demo.html))
 - [FsFx](https://github.com/Martinomagnifico/reveal.js-fsfx): A plugin for a button or other element that enters or exits fullscreen, and toggles classes on elements. ([Demo](https://martinomagnifico.github.io/reveal.js-fsfx/demo.html))
 - [Verticator](https://github.com/Martinomagnifico/reveal.js-verticator): A plugin that adds indicators to show the amount of slides in a vertical stack. Similar to the indicators at fullPage.js. ([Demo](https://martinomagnifico.github.io/reveal.js-verticator/demo.html))
