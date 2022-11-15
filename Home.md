@@ -4,5 +4,3 @@
 - [Articles and Tutorials](https://github.com/hakimel/reveal.js/wiki/Articles-&-Tutorials): Press articles and tutorials.
 
 For docs and installation instructions head on over to <https://revealjs.com>.
-
-If you are looking for Javascript courses, you can find them [here](https://skillcombo.com/topic/javascript/).
