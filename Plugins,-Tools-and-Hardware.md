@@ -5,7 +5,7 @@ If you want to create reveal.js presentations in a graphical editor, try [Slides
 
 A list of reveal.js plugins. Feel free to add your own!
 
-
+[reveal.js-mermaid-plugin](https://www.npmjs.com/package/reveal.js-mermaid-plugin): a plugin rendering [Mermaid](https://mermaid.js.org/) diagrams in browser, such as state charts, class diagrams, flowchart and many more.
 [reveal.js-plugins](https://github.com/rajgoel/reveal.js-plugins/): a collection including:
 - [animate](https://github.com/rajgoel/reveal.js-plugins/tree/master/animate): a plugin for animations using SVG.js ([Demo](https://rajgoel.github.io/reveal.js-demos/animate-demo.html))
 - [anything](https://github.com/rajgoel/reveal.js-plugins/tree/master/anything): a plugin for adding plots, charts, animated SVGs, or anything else inside an HTML object using a JSON string and a javascript function ([Demo](https://rajgoel.github.io/reveal.js-demos/anything-demo.html)). You can parameterize your content. Especially useful if you load your content from separate [Markdown](https://revealjs.com/markdown/#external-markdown) files - then you can inject HTML or modify it in Javascript, and reuse the Markdown files as templates.
