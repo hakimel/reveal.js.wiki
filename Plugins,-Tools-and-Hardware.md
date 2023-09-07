@@ -247,6 +247,7 @@ Useful tools for working with reveal.js.
 - [reveal-init](https://github.com/you-create/reveal-init), a Shell script for initiating Reveal.js presentation projects.
 - [kslides.com](https://kslides.com), a Kotlin DSL wrapper for reveal.js.
 - [Reveal-Pug-Scss-Starter](https://github.com/Martinomagnifico/reveal-pug-scss-starter), a small project to quickly start presentations with Reveal.js, using Pug (just try it out, you'll love it) and Scss.
+- [streamlit-reveal-slides](https://github.com/bouzidanas/streamlit-reveal-slides), create and add reveal.js HTML presentations to your Streamlit apps!
 
 ## Hardware
 
