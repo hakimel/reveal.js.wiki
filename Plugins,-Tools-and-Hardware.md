@@ -71,6 +71,8 @@ A list of reveal.js plugins. Feel free to add your own!
 
 [gamepad-plugin](https://github.com/bibixx/reveal.js-gamepad-plugin): Use your gamepad as a remote to advance through your slides
 
+[joycon-plugin](https://github.com/Firnael/reveal.js-joycon-plugin): Use your JoyCon as a remote to advance through your slides (inspired by the above plugin)
+
 [tagcloud-plugin](https://github.com/sebhildebrandt/reveal.js-tagcloud-plugin): Tagcloud generator  
 
 [reveal-wordcloud](https://gitlab.com/andersjohansson/reveal-wordcloud): Wordcloud generator using [wordcloud2.js](https://github.com/timdream/wordcloud2.js) for beautiful wordclouds.
