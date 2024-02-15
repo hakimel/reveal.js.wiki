@@ -1,1 +1,0 @@
-# https://github.com/hakimel/reveal.js.wiki.git
