@@ -221,6 +221,10 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal-livecode](https://github.com/lucienimmink/RevealLiveCode): Turn hljs code into live coding. With a `data-edit` target you can amaze your audience with live coding.
 
+[reveal.js-railroad](https://github.com/edc4it/reveal.js-railroad): Adds support for [railroad-diagrams](https://github.com/tabatkins/railroad-diagrams)
+
+[reveal.js-clipcode](https://github.com/edc4it/reveal.js-clipcode): Similar to [reveal.js-copycode](https://github.com/Martinomagnifico/reveal.js-copycode), adds a copy to clipboard option to code blocks
+
 ## Tools
 
 Useful tools for working with reveal.js.
