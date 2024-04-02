@@ -225,6 +225,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal.js-clipcode](https://github.com/edc4it/reveal.js-clipcode): Similar to [reveal.js-copycode](https://github.com/Martinomagnifico/reveal.js-copycode), adds a copy to clipboard option to code blocks
 
+[reveal.js-external-code](https://github.com/edc4it/reveal.js-external-code): Use code from a file as the source for a code block (requires a server)
+
 ## Tools
 
 Useful tools for working with reveal.js.
