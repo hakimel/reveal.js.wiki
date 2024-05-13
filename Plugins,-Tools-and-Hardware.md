@@ -228,6 +228,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal.js-external-code](https://github.com/edc4it/reveal.js-external-code): Use code from a file as the source for a code block (requires a server)
 
+[tldreveal](https://github.com/arthurrump/tldreveal): Another drawing/annotation plugin. Based on tldraw, with support for saving and loading annotations ([demo](https://arthurrump.github.io/tldreveal/))
+
 ## Tools
 
 Useful tools for working with reveal.js.
