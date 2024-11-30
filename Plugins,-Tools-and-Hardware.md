@@ -235,6 +235,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 Useful tools for working with reveal.js.
 
 - [slides.com](http://slides.com) Visual editor for reveal.js, create presentations without knowing how to code.
+- [gist-reveal(https://github.com/ryanj/gist-reveal) Gist-powered Reveal.js presentation service ([demo](https://gist-reveal.it))
 - [runnable.com](http://runnable.com/U51EjgiOZqRA3HoV/basic-reveal-js-example-for-node-javascript-and-presentations) Live editable example of the source code.
 - [prez](https://github.com/lmtm/prez) Generate Reveal.js slideshows from a set of markdowns.
 - [deck2pdf](https://github.com/melix/deck2pdf) Command-line tool for converting decks to PDF
