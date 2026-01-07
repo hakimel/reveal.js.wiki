@@ -222,11 +222,11 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [reveal-livecode](https://github.com/lucienimmink/RevealLiveCode): Turn hljs code into live coding. With a `data-edit` target you can amaze your audience with live coding.
 
-[reveal.js-railroad](https://github.com/edc4it/reveal.js-railroad): Adds support for [railroad-diagrams](https://github.com/tabatkins/railroad-diagrams)
+[reveal.js-railroad](https://codeberg.org/edc4it/reveal.js-railroad): Adds support for [railroad-diagrams](https://github.com/tabatkins/railroad-diagrams)
 
-[reveal.js-clipcode](https://github.com/edc4it/reveal.js-clipcode): Similar to [reveal.js-copycode](https://github.com/Martinomagnifico/reveal.js-copycode), adds a copy to clipboard option to code blocks
+[reveal.js-clipcode](https://codeberg.org/edc4it/reveal.js-clipcode): Similar to [reveal.js-copycode](https://github.com/Martinomagnifico/reveal.js-copycode), adds a copy to clipboard option to code blocks
 
-[reveal.js-external-code](https://github.com/edc4it/reveal.js-external-code): Use code from a file as the source for a code block (requires a server)
+[reveal.js-external-code](https://codeberg.org/edc4it/reveal.js-external-code): Use code from a file as the source for a code block (requires a server)
 
 [tldreveal](https://github.com/arthurrump/tldreveal): Another drawing/annotation plugin. Based on tldraw, with support for saving and loading annotations ([demo](https://arthurrump.github.io/tldreveal/))
 
