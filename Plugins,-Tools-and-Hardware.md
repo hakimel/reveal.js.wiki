@@ -267,6 +267,8 @@ Useful tools for working with reveal.js.
 - [Reveal-Pug-Scss-Starter](https://github.com/Martinomagnifico/reveal-pug-scss-starter), a small project to quickly start presentations with Reveal.js, using Pug (just try it out, you'll love it) and Scss.
 - [streamlit-reveal-slides](https://github.com/bouzidanas/streamlit-reveal-slides), create and add reveal.js HTML presentations to your Streamlit apps!
 - [MkSlides](https://github.com/MartenBE/mkslides) Use `mkslides` to easily turn markdown files into beautiful slides using the power of [Reveal.js](https://revealjs.com/)! The workflow and commands are heavily inspired by [MkDocs](https://pypi.org/project/mkdocs/) and [reveal-md](https://github.com/webpro/reveal-md).
+- [revealjs-validator](https://github.com/maciejdzierzek/revealjs-validator) Static HTML/CSS/config validator with 66 rules derived from official Reveal.js docs. Catches silent failures like CSS backgrounds instead of data-background, broken auto-animate pairs, invalid transitions, dead CSS. Supports per-file and cross-file validation, auto-fix, pre-commit hooks. CLI + programmatic API.
+
 
 ## Hardware
 
