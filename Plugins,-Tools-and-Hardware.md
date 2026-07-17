@@ -269,6 +269,7 @@ Useful tools for working with reveal.js.
 - [MkSlides](https://github.com/MartenBE/mkslides) Use `mkslides` to easily turn markdown files into beautiful slides using the power of [Reveal.js](https://revealjs.com/)! The workflow and commands are heavily inspired by [MkDocs](https://pypi.org/project/mkdocs/) and [reveal-md](https://github.com/webpro/reveal-md).
 - [revealjs-validator](https://github.com/maciejdzierzek/revealjs-validator) Static HTML/CSS/config validator with 66 rules derived from official Reveal.js docs. Catches silent failures like CSS backgrounds instead of data-background, broken auto-animate pairs, invalid transitions, dead CSS. Supports per-file and cross-file validation, auto-fix, pre-commit hooks. CLI + programmatic API.
 - [Reveal.js Screenshot & PDF Export](https://addons.mozilla.org/firefox/addon/reveal-js-screenshot-export/) Firefox extension that captures every slide and fragment of a reveal.js presentation as PNG/JPG/WebP images or a single PDF, with auto-capture to the end — no changes to the deck, 100% local processing.
+- [Reveal.js Screenshot & PDF Export](https://chromewebstore.google.com/detail/eaihnpfkpnbmbahplffebpplleofkice?utm_source=item-share-cb) Chrome extension that captures every slide and fragment of a reveal.js presentation as PNG/JPG/WebP images or a single PDF, with auto-capture to the end — no changes to the deck, 100% local processing.
 
 
 ## Hardware
