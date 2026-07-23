@@ -230,6 +230,8 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [tldreveal](https://github.com/arthurrump/tldreveal): Another drawing/annotation plugin. Based on tldraw, with support for saving and loading annotations ([demo](https://arthurrump.github.io/tldreveal/))
 
+[reveal.js-touchcontrols](https://github.com/florianloyns/reveal.js-touchcontrols): On-screen controls to operate reveal.js on touch displays and smartboards: pen annotation, zoom, pause, overview and fullscreen. Standalone, no theme needed; pairs with Smallcontrol. ([Demo](https://florianloyns.github.io/reveal.js-touchcontrols/demo.html))
+
 ## Tools
 
 Useful tools for working with reveal.js.
