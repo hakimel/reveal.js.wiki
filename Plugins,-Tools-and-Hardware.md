@@ -232,9 +232,6 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 [tldreveal](https://github.com/arthurrump/tldreveal): Another drawing/annotation plugin. Based on tldraw, with support for saving and loading annotations ([demo](https://arthurrump.github.io/tldreveal/))
 
-### Plugins for teaching
-Small, dependency-free plugins built for teaching at a smartboard. Each ships its own CSS and works with a finger on a touch display.
-
 - [reveal.js-quiz](https://github.com/florianloyns/reveal.js-quiz): Interactive exercises — single choice, multiple choice, true/false, ordering and matching. One markup scheme, one `data-type` per exercise. ([Demo](https://florianloyns.github.io/reveal.js-quiz/demo.html))
 - [reveal.js-quizgrid](https://github.com/florianloyns/reveal.js-quizgrid): A category × points quiz board. Tap a tile to reveal the question, then the answer. ([Demo](https://florianloyns.github.io/reveal.js-quizgrid/demo.html))
 - [reveal.js-glossary](https://github.com/florianloyns/reveal.js-glossary): Inline term definitions. Mark a term, hover or tap it, and a short explanation pops up next to it. ([Demo](https://florianloyns.github.io/reveal.js-glossary/demo.html))
