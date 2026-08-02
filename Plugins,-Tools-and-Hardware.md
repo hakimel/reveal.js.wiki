@@ -234,14 +234,17 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 
 ### Plugins for teaching
 Small, dependency-free plugins built for teaching at a smartboard. Each ships its own CSS and works with a finger on a touch display.
+
 - [reveal.js-quiz](https://github.com/florianloyns/reveal.js-quiz): Interactive exercises — single choice, multiple choice, true/false, ordering and matching. One markup scheme, one `data-type` per exercise. ([Demo](https://florianloyns.github.io/reveal.js-quiz/demo.html))
 - [reveal.js-quizgrid](https://github.com/florianloyns/reveal.js-quizgrid): A category × points quiz board. Tap a tile to reveal the question, then the answer. ([Demo](https://florianloyns.github.io/reveal.js-quizgrid/demo.html))
 - [reveal.js-glossary](https://github.com/florianloyns/reveal.js-glossary): Inline term definitions. Mark a term, hover or tap it, and a short explanation pops up next to it. ([Demo](https://florianloyns.github.io/reveal.js-glossary/demo.html))
 - [reveal.js-hotspot](https://github.com/florianloyns/reveal.js-hotspot): Annotate an image in place — markers on the picture, a tap opens the name and explanation beside them; prints as a numbered textbook page. ([Demo](https://florianloyns.github.io/reveal.js-hotspot/demo.html) · [Editor](https://florianloyns.github.io/reveal.js-hotspot/editor/))
 - [reveal.js-termcluster](https://github.com/florianloyns/reveal.js-termcluster): Interactive word clouds, ideal as an advance organizer at the start of a topic. ([Demo](https://florianloyns.github.io/reveal.js-termcluster/demo.html))
 - [reveal.js-sequence](https://github.com/florianloyns/reveal.js-sequence): Walk a procedure step by step, or a course of events along a real time axis, both from the same markup. ([Demo](https://florianloyns.github.io/reveal.js-sequence/demo.html))
+- [reveal.js-cycle](https://github.com/florianloyns/reveal.js-cycle): Show a closed cycle instead of a straight line — the nursing process, a control loop, a vicious circle. Stations advance one at a time and the whole loop stays visible. ([Demo](https://florianloyns.github.io/reveal.js-cycle/demo.html))
 - [reveal.js-stepped](https://github.com/florianloyns/reveal.js-stepped): Build long quotes and source texts sentence by sentence, so the audience reads along instead of skipping ahead. ([Demo](https://florianloyns.github.io/reveal.js-stepped/demo.html))
 - [reveal.js-touchcontrols](https://github.com/florianloyns/reveal.js-touchcontrols): On-screen controls to operate reveal.js on touch displays and smartboards: pen annotation, zoom, pause, overview and fullscreen. Standalone, no theme needed; pairs with Smallcontrol. ([Demo](https://florianloyns.github.io/reveal.js-touchcontrols/demo.html))
+
 
 ## Tools
 
