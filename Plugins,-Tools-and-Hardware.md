@@ -243,6 +243,7 @@ This plugin sets your vertical 0 index as your main deck. Whenever you change yo
 - [reveal.js-stepped](https://github.com/florianloyns/reveal.js-stepped): Build long quotes and source texts sentence by sentence, so the audience reads along instead of skipping ahead. ([Demo](https://florianloyns.github.io/reveal.js-stepped/demo.html))
 - [reveal.js-touchcontrols](https://github.com/florianloyns/reveal.js-touchcontrols): On-screen controls to operate reveal.js on touch displays and smartboards: pen annotation, zoom, pause, overview and fullscreen. Standalone, no theme needed; pairs with Smallcontrol. ([Demo](https://florianloyns.github.io/reveal.js-touchcontrols/demo.html))
 
+[reveal-rtl](https://github.com/darajoukar/reveal-rtl): Right-to-left presentations (Persian, Arabic): RTL fixes for every theme, Persian/Arabic digits, Jalali and Hijri dates, bundled Vazirmatn font, localized help and speaker view, plus an optional toolbar (searchable slide list, timer, laser/pen, zoom, theme switcher, PDF/Markdown/offline HTML export). ([Demo](https://darajoukar.github.io/reveal-rtl/demo/))
 
 ## Tools
 
